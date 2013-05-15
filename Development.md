@@ -22,7 +22,7 @@
 ## Roadmap
 
 ## Sup-0.13
-* Release sup-0.13 very soon: will _not_ include maildir-syncback support or work on Ruby 2.
+* Support with critical bugfixes for a while, if enough resources.
 
 ## Sup-0.14
 * Support Ruby 2.0.0 (milestone 2) and 1.9
