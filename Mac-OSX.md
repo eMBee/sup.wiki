@@ -1,4 +1,4 @@
-# Ruby Gems
+## Ruby Gems
 
 Ensure Ruby and [[RubyGems]] are
 [upgraded](http://www.google.com/search?q=mac+os+x+upgrade+ruby+gems).
@@ -6,7 +6,10 @@ Then install the sup gem:
 
      sudo gem install sup
 
-# Sending Mail
+### Useful links
+For setting up homebrew with rvm and everything: http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/
+
+## Sending Mail
 
 [MacPorts](http://www.macports.org/) is an excellent software
 distribution system similar to Debian's APT. You can use
@@ -17,7 +20,7 @@ Or [setup your postfix similar to this](http://linsec.ca/Using_mutt_on_OS_X#mail
 
 
 
-# command completion from OS X Address Book
+## command completion from OS X Address Book
 
 run sup -l and make sure your version of sup supports the
 extra-contact-addresses hook. This is only tested against 10.6
@@ -58,7 +61,7 @@ installed.
 
 
 
-# Opening attachments using mime-view hook
+## Opening attachments using mime-view hook
 
 run sup -l and make sure your version of sup supports the mime-view
 hook.. if so:
