@@ -12,12 +12,12 @@ where NUMERICKEYID can be obtained from gpg --list-keys if you don't already kno
 
 Further information regarding how sup handles gpg integration may be gleaned from `crypto.rb`
 
-Note: As of March 9, 2010, sup seems to ignore the ":gpgkey:" setting and just use the "from" e-mail address to choose the gpg key to use. There doesn't seem to be any mention of ":gpgkey:" in sup's source. You can add an e-mail address to an existing key using adduid after gpg --edit-key as described in [gpg's manual].
+## Activation
+GPG isn't built-in in sup. As of version 0.13, it uses [the gpgme gem](https://github.com/ueno/ruby-gpgme) with the specific 1.0.8 version because of API breaking changes in later versions. If you want to enable GPG, install the specific gpg gem : 
 
-Note2: As of sup 0.12 (released January 2011) the ":gpgkey:" option has been re-introduced.
-
-After sup 0.12, sup has moved to using the gpgme gem instead of the gpg binary. To install the gem on ubuntu you should install the libgpgme11-dev package and then "gem install gpgme".
-
+```shell
+gem i gpgme -v 1.0.8
+```
 ## Using pinentry-curses (GPG-agent without a new graphical window)
 
 Starting from the [next branch of sup at 2009-10-11](http://gitorious.org/sup/mainline/commit/4812245a2f975370290fb4235b05e9eca793e318) you can use pinentry-curses without messing up sup’s curses interface.
@@ -160,3 +160,12 @@ end
 
 recipients.map { |r| lookup_table.has_key?(r) ? lookup_table[r] : r }.flatten
 ```
+
+
+## History of the feature
+
+As of March 9, 2010, sup seems to ignore the ":gpgkey:" setting and just use the "from" e-mail address to choose the gpg key to use. There doesn't seem to be any mention of ":gpgkey:" in sup's source. You can add an e-mail address to an existing key using adduid after gpg --edit-key as described in [gpg's manual].
+
+As of sup 0.12 (released January 2011) the ":gpgkey:" option has been re-introduced.
+
+After sup 0.12, sup has moved to using the gpgme gem instead of the gpg binary. To install the gem on ubuntu you should install the libgpgme11-dev package and then "gem install gpgme".
