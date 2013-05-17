@@ -10,7 +10,7 @@ gem install sup
 ```
 
 If that does not work, please see below for platform specific instructions.
-Or you can refer to the [[general installation process|Installation:-General-Process]].
+Or you can refer to the [[general installation prohttp://rubyforge.org/mailman/listinfo/sup-develcess|Installation:-General-Process]].
 
 ### Platform specific instructions
 
@@ -84,7 +84,7 @@ Or you can refer to the [[general installation process|Installation:-General-Pro
 ### Elsewhere
 
 * [Sup homepage](http://supmua.org/)
-* [sup-talk mailinglist](https://groups.google.com/forum/?hl=en&fromgroups#!forum/sup-talk) General sup talk [signup](http://rubyforge.org/mailman/listinfo/sup-talk)
+* [sup-talk mailinglist](https://groups.google.com/forum/?hl=en&fromgroups#!forum/sup-talk) General sup talk [ [signup](http://rubyforge.org/mailman/listinfo/sup-talk) ]
 * [sup-announce mailinglist](http://rubyforge.org/pipermail/sup-announce/) One email per release
 * [sup-devel mailinglist](http://rubyforge.org/pipermail/sup-devel/) Development specific talk
 * IRC, #sup @ freenode.net
