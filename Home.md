@@ -33,10 +33,7 @@ Or you can refer to the [[general installation process|Installation:-General-Pro
 ## Configuring the way email leaves
 
 * [[msmtp]]
-* [[sSMTP]]
 * [[putmail]]
-* [[nbsmtp]]
-* [[Sendmail]]
 
 ## Configuring the way email is retrieved
 
