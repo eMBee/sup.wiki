@@ -1,4 +1,4 @@
-See an example here: [[Gmail-Offline-Imap-Smtp]]
+See an example here: [[Complete gmail configuration]]
 
 ## Folder translation
 Warning: These settings might eat your mail.

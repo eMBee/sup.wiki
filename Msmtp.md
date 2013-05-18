@@ -1,3 +1,7 @@
-# Msmtp
+See an example with msmtp in a complete setup in
+[[Complete gmail configuration#Configuring-msmtp]].
 
-See an example with msmtp in a complete setup in [[Gmail-Offline-Imap-Smtp]].
+## See also
+
+* [[Securely Store Password]] - never store password clear text.
+* [Archlinux's wiki page for msmtp](https://wiki.archlinux.org/index.php/Msmtp)
