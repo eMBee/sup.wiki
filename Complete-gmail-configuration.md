@@ -122,6 +122,9 @@ In the process of `sup-config`, when asked to add a source,
 choose "maildir" and enter `~/mail/personal/archive`. Or
 `~/mail/personal/INBOX` if you choosed so.
 
+> Note: as of sup 0.13.0, `~` sign won't be expanded. This will be fixed in
+  0.13.1. Please enter full absolute path at this moment.
+
 After you're done with `sup-config`, you can start `sup` to see all your
 mails!
 

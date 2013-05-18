@@ -1,1 +1,1 @@
-See [[Complete Gmail Configuratino]].
+See [[Complete gmail configuration]].
