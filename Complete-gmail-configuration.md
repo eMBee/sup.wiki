@@ -76,6 +76,39 @@ all your mails.
 
 Now that you're back, let's continue:
 
+## Add maildir source to sup
+
+Now you can go read the [[New User Guide]] to get a sense of how sup looks
+like. Keep reading until you hit running `sup-config`, which is a wizard
+to get you started.
+
+In the process of `sup-config`, when asked to add a source,
+choose "maildir" and enter `~/mail/personal/archive`. Or
+`~/mail/personal/INBOX` if you choosed so.
+
+> Note: as of sup 0.13.0, `~` sign won't be expanded. This will be fixed in
+  0.13.1. Please enter full absolute path at this moment.
+
+After you're done with `sup-config`, you can start `sup` to see all your
+mails!
+
+## Receiving mails
+
+Create a file at `~/.sup/hooks/before-poll.rb` with the following Ruby
+code:
+
+```ruby
+say "Running offlineimap..."
+system "offlineimap", "-o", "-u", "quiet"
+```
+
+Now sup will launch offlineimap everytime you poll for email.
+Including:
+
+* When sup starts
+* When sup polls by the `poll_interval` config value
+* When you asks sup to poll for mails instantly
+
 ## Configuring msmtp
 
 Create a `~/.msmtprc`, it should look something like this (again, fill in
@@ -111,39 +144,6 @@ Now you can test if msmtp works correctly by sending yourself a mail:
 ```sh
 $ echo Wheee! | msmtp user@domail.com
 ```
-
-## Add maildir source to sup
-
-Now you can go read the [[New User Guide]] to get a sense of how sup looks
-like. Keep reading until you hit running `sup-config`, which is a wizard
-to get you started.
-
-In the process of `sup-config`, when asked to add a source,
-choose "maildir" and enter `~/mail/personal/archive`. Or
-`~/mail/personal/INBOX` if you choosed so.
-
-> Note: as of sup 0.13.0, `~` sign won't be expanded. This will be fixed in
-  0.13.1. Please enter full absolute path at this moment.
-
-After you're done with `sup-config`, you can start `sup` to see all your
-mails!
-
-## Receiving mails
-
-Create a file at `~/.sup/hooks/before-poll.rb` with the following Ruby
-code:
-
-```ruby
-say "Running offlineimap..."
-system "offlineimap", "-o", "-u", "quiet"
-```
-
-Now sup will launch offlineimap everytime you poll for email.
-Including:
-
-* When sup starts
-* When sup polls by the `poll_interval` config value
-* When you asks sup to poll for mails instantly
 
 ## Configuring Sup to use msmtp
 
