@@ -23,11 +23,12 @@ Or you can refer to the [[general installation process|Installation:-General-Pro
 ## Basic Configuration and Getting Started
 
 * [[New User Guide]]
+* [[Complete gmail configuration]] -
+  recommended if you haven't heard of what's Maildir
 * [[Adding Sources]]
 * [[Keyboard Reference]]
 * [[Configuration Options]]
 * [[Searching your mail]]
-* [[Complete gmail configuration]]
 
 ## Configuring the way email leaves
 
