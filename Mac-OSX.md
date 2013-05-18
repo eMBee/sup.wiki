@@ -1,20 +1,30 @@
 ## Ruby Gems
 
-Ensure Ruby and [[RubyGems]] are
-[upgraded](http://www.google.com/search?q=mac+os+x+upgrade+ruby+gems).
+Ensure Ruby and [[RubyGems]] are [upgraded](http://www.google.com/search?q=mac+os+x+upgrade+ruby+gems). And that you have a recent ncurses installed (see below), make sure your ruby version is supported by sup.
+
 Then install the sup gem:
 
      sudo gem install sup
+
+## Installing recent ncurses with wide character support
+Set up e.g. [homebrew](http://mxcl.github.io/homebrew/) using their installation instructions and use it to install ncurses:
+```
+$ brew tap homebrew/dupes
+$ brew install ncurses
+$ brew doctor
+
+# To set up your system to use this version of ncurses in place of the system one
+$ brew link ncurses # might require a --force
+```
+
+you should now be set for installing ncursesw-sup.
 
 ### Useful links
 For setting up homebrew with rvm and everything: http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/
 
 ## Sending Mail
 
-[MacPorts](http://www.macports.org/) is an excellent software
-distribution system similar to Debian's APT. You can use
-[[MacPorts]] to install one of the null mailers (ssmtp, msmtp) discussed in this
-wiki.
+[Homebrew](http://mxcl.github.io/homebrew/) or [MacPorts](http://www.macports.org/) are package managers and software distribution systems. You can use MacPorts or Homebrew to install one of the null mailers (ssmtp, msmtp) discussed in this wiki.
 
 Or [setup your postfix similar to this](http://linsec.ca/Using_mutt_on_OS_X#mailcap)
 
