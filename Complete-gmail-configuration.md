@@ -92,7 +92,7 @@ choose "maildir" and enter `~/mail/personal/archive`. Or
 After you're done with `sup-config`, you can start `sup` to see all your
 mails!
 
-## Receiving mails
+## Fetching mails
 
 Create a file at `~/.sup/hooks/before-poll.rb` with the following Ruby
 code:
