@@ -35,7 +35,7 @@ Note: if you're using [rvm], you probably want to create a dedicated
 Finally:
 
 ```sh
-$ ruby -Ilib bin/sup
+$ bin/sup
 ```
 
 If you wish to test the **development** branch (latest changes) you can do that by doing:
@@ -43,7 +43,7 @@ If you wish to test the **development** branch (latest changes) you can do that 
 ```sh
 # After `bundle install`
 $ git checkout -b develop origin/develop
-$ ruby -Ilib bin/sup
+$ bin/sup
 ```
 
 [git]: http://git-scm.com/
