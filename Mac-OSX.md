@@ -3,8 +3,9 @@
 Ensure Ruby and [[RubyGems]] are [upgraded](http://www.google.com/search?q=mac+os+x+upgrade+ruby+gems). And that you have a recent ncurses installed (see below), make sure your ruby version is supported by sup.
 
 Then install the sup gem:
-
-     sudo gem install sup
+```
+$ gem install sup
+```
 
 ## Installing recent ncurses with wide character support
 Set up e.g. [homebrew](http://mxcl.github.io/homebrew/) using their installation instructions and use it to install ncurses:
