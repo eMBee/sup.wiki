@@ -10,7 +10,7 @@ gem install sup
 ```
 
 If that does not work, please see below for platform specific instructions.
-Or you can refer to the [[general installation prohttp://rubyforge.org/mailman/listinfo/sup-develcess|Installation:-General-Process]].
+Or you can refer to the [[general installation process|Installation:-General-Process]].
 
 ### Platform specific instructions
 
