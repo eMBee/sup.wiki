@@ -151,7 +151,7 @@ In `~/.sup/config.yaml`, for each account, search for `sendmail` and modify
 the lines you've found to make them like this:
 
 ```
-:sendmail: msmtp -t --read-envelop-from
+:sendmail: msmtp -t --read-envelope-from
 ```
 
 So finally your account config looks like:
