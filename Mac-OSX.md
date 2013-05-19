@@ -20,8 +20,7 @@ $ brew link ncurses # might require a --force
 
 you should now be set for installing ncursesw-sup.
 
-### Useful links
-For setting up homebrew with rvm and everything: http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/
+A useful tutorial for setting up homebrew with rvm and everything can be found at: http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/
 
 ## Sending Mail
 
