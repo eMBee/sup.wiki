@@ -89,6 +89,10 @@ Or you can refer to the [[general installation process|Installation:-General-Pro
 
 ## Meta
 
+> Note: We would like to encourage users of sup to contribute and edit this wiki if you
+  discover erroneous information or if you use or configured sup in a way that may be valuable
+  to others. 
+
 * The original Sup wiki was lost, more infomation: [[OriginalWiki]]
 * [[Editing This Damn Wiki]]
 
