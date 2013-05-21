@@ -42,8 +42,11 @@ status_backend = sqlite
 type = Maildir
 localfolders = ~/mail/personal
 # Spaces in pathname are bad. Lets use `archive` which is a simple word
-# Besides, we only need `All Mail` folder.
+# Besides, we only need `All Mail` folder. 
 # Sup would manage mails on its own.
+# If your GMail language setting is not English, you can execute 
+# `offlineimap --info` to find out the name of folder which is 
+# translated and encoded after your account is configured.
 nametrans = lambda folder: {'archive': '[Gmail]/All Mail',
                             }.get(folder, folder)
 
