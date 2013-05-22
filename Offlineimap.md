@@ -33,9 +33,13 @@ nametrans: lambda s: dict((value,key) for key,value in
 
 ```
 
-Note that for some users, the gmail folders are like `[Google Mail]/All Mail` rather than `[Gmail]/All Mail`
+Note that for some users the GMail folders can be `[Google Mail]/All Mail` rather than `[Gmail]/All Mail`.
 
-This example uses the 'utf7.py' script described in the section below. It might be possible to extract the folder translation so that is not necessary to write it two times.
+This example uses the 'utf7.py' script described in the section below. 
+
+#### Improvements
+- The dict () setup should be factored out so that it is not necessary to write it twice.
+- decode () and encode () to imap4-utf-7 is done before the dict () translation, this might be inconvenient since the folder names will be in imap4 encoding.
 
 ### UTF-8 issues
 IMAP has its own kind of encoding (IMAP-4-UTF-7), using a pythonfile it is possible to translate this into regular UTF-8. This has to be done both ways (Local and Remote) so that the folders map correctly. This gist holds an implementation of this conversion: https://gist.github.com/gauteh/5402888
