@@ -20,6 +20,10 @@ Or you can refer to the [[general installation process|Installation:-General-Pro
 * [[Mac OSX]]
 * Windows: Not supported.
 
+> Note: We would like to encourage users of sup to contribute to and edit this wiki. If you
+  discover erroneous information or if you use or configured sup in a way that may be valuable
+  to others, please edit or add the information. 
+
 ## Basic Configuration and Getting Started
 
 * [[New User Guide]]
@@ -88,10 +92,6 @@ Or you can refer to the [[general installation process|Installation:-General-Pro
 * IRC, #sup @ freenode.net
 
 ## Meta
-
-> Note: We would like to encourage users of sup to contribute and edit this wiki if you
-  discover erroneous information or if you use or configured sup in a way that may be valuable
-  to others. 
 
 * The original Sup wiki was lost, more infomation: [[OriginalWiki]]
 * [[Editing This Damn Wiki]]
