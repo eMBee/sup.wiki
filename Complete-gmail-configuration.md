@@ -77,6 +77,8 @@ Oh, if you haven't installed sup yet, you may do it now by following
 [[Home#Installation]] while leaving offlineimap working hard to download
 all your mails.
 
+See the [[Offlineimap]] page for more suggestions and details.
+
 Now that you're back, let's continue:
 
 ## Add maildir source to sup
@@ -179,7 +181,8 @@ And here're some more to read to make your mailing experience even better:
 * Read the full [[New User Guide]]
 * [[Securely store password]]
 * [Run offlineimap outside of sup][external offlineimap]
-* [[More topics on advanced sup usage|Home#Advanced-Usage]]
+* [[Offlineimap tips and details|Offlineimap]]
+* [[More topics on advanced sup usage|Home#advanced-Usage]]
 
 ## Switching cold turkey
 
