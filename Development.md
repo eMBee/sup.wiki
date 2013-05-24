@@ -12,8 +12,6 @@
 * [[Using RVM for different ruby environments]]
 * [[Programmatically Accessing Sups Index]]
 * [[Contributing]]
-* [[Wishlist]]
-* [[Heliotrope and Turnsole]]
 
 ## Mailing list
 * [sup-devel mailinglist](http://rubyforge.org/pipermail/sup-devel/) Development specific talk
