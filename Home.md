@@ -28,7 +28,7 @@ Or you can refer to the [[general installation process|Installation:-General-Pro
 
 * [[New User Guide]]
 * [[Complete gmail configuration]] -
-  recommended if you haven't heard of what's Maildir
+  recommended if you haven't heard of what Maildir is
 * [[Adding Sources]]
 * [[Keyboard Reference]]
 * [[Configuration Options]]
