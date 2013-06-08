@@ -94,6 +94,7 @@ Or you can refer to the [[general installation process|Installation:-General-Pro
 
 * The original Sup wiki was lost, more infomation: [[OriginalWiki]]
 * [[Editing This Damn Wiki]]
+* [[Why sup ?|Philosophy]] A philosophical statement by the original creator, [[William Morgan|http://masanjin.net/]] on why sup was born.
 
 ## Future content
 
