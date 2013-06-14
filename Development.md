@@ -15,22 +15,23 @@
 
 ## Mailing list
 * [sup-devel mailinglist](http://rubyforge.org/pipermail/sup-devel/) Development specific talk
-* Also subscribe to sup-talk
+* Also check out the sup-talk list
 
 ## Roadmap
 
-## Sup-0.13
-* Support with critical bugfixes for a while, if enough resources.
+## Sup-0.13 line
+* Efforts to support Ruby 1.8 will continue on the 'line-0.13' branch. Development for Ruby 1.9 has already started to diverge.
 
 ## Sup-0.14
+* Continued bug fixes and stepwise feature implementations which do not break existing setups, supporting Ruby 1.9.
+* Migrate to Psych (issue #17) [X]
+* Get rid of Iconv (issue #23) [/]
+* Include maildir-syncback?
+
+## Sup-future
 * Support Ruby 2.0.0 (milestone 2) and 1.9
-* Re-brand to the Sup developers and this infrastructure (issue #20)
-* Migrate to Psych (issue #17)
-  * Requires a configuration file migration
 * Remove all deprecated and abandoned dependencies and components:
-  * Iconv (issue #23) ([[Development:-UTF-8]])
   * Switch to Mail from RMail
-  * Drop the bad ncursesw gem
 * Implement IMAP syncback support ([[Development:-Maildir-SyncBack]])
 * Update to version 2 of the gpgme gem
 * Get UTF-8 encoding right ([[Development:-UTF-8]])
