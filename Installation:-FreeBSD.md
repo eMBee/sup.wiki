@@ -24,6 +24,7 @@ At this stage, it is best to allow `gem` to install sup's dependencies, as some 
 
 ```bash
 gem install ncursesw-sup
+gem install iconv # this will not be required from sup-0.14
 gem install sup
 ```
 
