@@ -18,6 +18,7 @@ Or you can refer to the [[general installation process|Installation:-General-Pro
 * [[Fedora|Installation: Fedora]]
 * [[Archlinux|Installation:-Archlinux]]
 * [[Mac OSX]]
+* [[FreeBSD|Installation:-FreeBSD]]
 * Windows: Not supported.
 
 > Note: We would like to encourage users of sup to contribute to and edit this wiki. If you
