@@ -18,6 +18,8 @@ devel/rubygem-rake
 devel/ncurses
 ```
 
+## Installing sup
+
 At this stage, it is best to allow `gem` to install sup's dependencies, as some of the versions in ports are slightly out of date.  As root, run:
 
 ```bash
