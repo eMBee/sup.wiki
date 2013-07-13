@@ -160,7 +160,7 @@ index, or you can make use of the full Xapian query syntax
 
 You can combine those all together. For example:
 
-     label:ruby-talk subject:\[ANN\] -rails on:today
+     label:ruby-talk subject:[ANN] -rails on:today
 
 Play around with the search, and see the Xapian documentation for
 details on more sophisticated queries (date ranges, "within n words",
