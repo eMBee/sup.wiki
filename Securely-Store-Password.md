@@ -27,7 +27,7 @@ Install Python and the
 
 Optionally, if you want to use gnome-keyring / kwallet as the backend for
 python-keyring, you'll need to install corresponding adapter module like
-python-gnomekeyring.
+`libgnome-keyring`, `python2-gobject` and alike.
 
 Now you can store your password securely via Python:
 
