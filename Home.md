@@ -63,6 +63,7 @@ Note that install sup via both your native package manager and instructions from
 * [[File Formats]]
 * [[Removing A Source]]
 * [[Thunderbird Import]]
+* [[Backing up the index]]
 
 ## Experimental Features
 
