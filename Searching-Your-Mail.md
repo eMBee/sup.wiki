@@ -51,12 +51,12 @@ for multi-word descriptions).
 
 
 You can combine those all together. For example:
-**label:ruby-talk subject:\[ANN\] -rails on:today**
+**label:ruby-talk subject:\\\[ANN\\\] -rails on:today**
 
 
 By default, query terms are combined with AND, i.e. all conditions
 must be true. The example above is equivalent to:
-**label:ruby-talk AND subject:\[ANN\] AND -rails AND on:today**
+**label:ruby-talk AND subject:\\\[ANN\\\] AND -rails AND on:today**
 
 
 Exception: Query terms within the same field type are combined as
