@@ -94,22 +94,3 @@ Note that install sup via both your native package manager and instructions from
 * The original Sup wiki was lost, more infomation: [[OriginalWiki]]
 * [[Editing This Damn Wiki]]
 * [[Why sup ?|Philosophy]] A philosophical statement by the original creator, [[William Morgan|http://masanjin.net/]] on why sup was born.
-
-## Future content
-
-### Importing mail from sources
-Tutorial for new users how to import mails from their sources
-(tagging what's outbox and what's inbox and that I already read my
-40000 mails) without having to do every single thing (selecting
-mail, hitting return and x to mark everything as read for instance)
-by hand would be really, really, really, really awesome.
-
-### Address Book / Contact List surfing
-(A description of the formats and possible directives of each
-config file would be super handy)
-
-### Internal workings
-"I'm nuts/interested and want to know how Sup does its searching/tagging thing"
-
-### Spam
-Filtering spam
