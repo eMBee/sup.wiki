@@ -167,7 +167,7 @@ So finally your account config looks like:
     :signature: /home/user/.signature
     :email: username@domain.com
     :name: Your Name
-    :sendmail: msmtp -t --read-envelop-from
+    :sendmail: msmtp -t --read-envelope-from
 ```
 
 Now sup should be able to send mails using msmtp. Press `c` in sup to
