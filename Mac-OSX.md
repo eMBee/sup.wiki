@@ -30,7 +30,7 @@ Or [setup your postfix similar to this](http://linsec.ca/Using_mutt_on_OS_X#mail
 
 
 
-## command completion from OS X Address Book
+## Command completion from OS X Address Book
 
 run sup -l and make sure your version of sup supports the
 extra-contact-addresses hook. This is only tested against 10.6
