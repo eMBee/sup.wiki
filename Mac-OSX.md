@@ -18,9 +18,12 @@ $ brew doctor
 $ brew link ncurses # might require a --force
 ```
 
-you should now be set for installing ncursesw-sup (make sure you don't have any [old](https://github.com/sup-heliotrope/sup/issues/69) versions of ncurses-ruby installed).
+you should now be set for installing ncursesw-sup.
 
 A useful tutorial for setting up homebrew with rvm and everything can be found at: http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/
+
+### Troubleshooting ncurses issues
+* Make sure you have no other ncurses gems installed ([#69](https://github.com/sup-heliotrope/sup/issues/69))
 
 ## Sending Mail
 
