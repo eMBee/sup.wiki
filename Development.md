@@ -4,6 +4,7 @@
 * [[Development:-Maildir-SyncBack]]
 * [[Development:-UTF-8]]
 * [[Development:-Releasing-a-new-sup]]
+* [[Development:-Crypto]]
 
 ## Useful pages
 
