@@ -21,15 +21,16 @@
 
 ## Roadmap
 
-## Sup-0.13 line [milestone](https://github.com/sup-heliotrope/sup/issues?milestone=3&state=closed)
+## Sup-0.13 line ([milestone](https://github.com/sup-heliotrope/sup/issues?milestone=3&state=closed))
 * Efforts to support Ruby 1.8 will continue on the 'line-0.13' branch. Development for Ruby 1.9 has already started to diverge.
 
-## Sup-0.14 [milestone](https://github.com/sup-heliotrope/sup/issues?milestone=2&state=open)
+## Sup-0.14 ([milestone](https://github.com/sup-heliotrope/sup/issues?milestone=2&state=open))
 * Continued bug fixes and stepwise feature implementations which do not break existing setups, supporting Ruby 1.9.
 * [X] Migrate to Psych (issue #17)
 * [X] Get rid of Iconv (issue #23)
 * [/] Update to version 2 of the gpgme gem
 * [ ] Include maildir-syncback (should be postponed to second release)
+* Migration instructions for users going 0.13 to 0.14: [[Migration-0.13-to-0.14]]
 
 ## Sup-future
 * [/] Support Ruby 2.0.0 (milestone 2) and 1.9 (fails on RMail).
