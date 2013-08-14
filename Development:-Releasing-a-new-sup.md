@@ -3,8 +3,12 @@ Checklist:
 * Generate new CONTRIBUTORS: [git-rank-contributors](https://gitorious.org/willgit/mainline/blobs/master/bin/git-rank-contributors)
 * Update [ReleaseNotes](https://github.com/sup-heliotrope/sup/blob/develop/ReleaseNotes)
 * Update [History.txt](https://github.com/sup-heliotrope/sup/blob/develop/History.txt)
-* Create release branch or tag
-* Update version number
-* Merge into master
-* Tag
+* Create release branch (not necessarily to be published)
+* Update version number in [lib/sup/version.rb](https://github.com/sup-heliotrope/sup/blob/develop/lib/sup/version.rb)
+* Create release commit with these changes
+* Tag (and sign!) with release-*.*.*
+* Merge tag into master
+* Merge tag _except_ version.rb into develop
+* Push branches and tag
+* Create gem (set environment variable REL to the new version number)
 * Upload gem
