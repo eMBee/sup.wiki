@@ -14,34 +14,35 @@
 * [[Programmatically Accessing Sups Index]]
 * [[Contributing]]
 
-## Mailing list
+## Community
 * [sup-devel mailinglist](http://rubyforge.org/pipermail/sup-devel/) Development specific talk
 * Also check out the sup-talk list
+* The irc channel #sup @ freenode is the place to idle, ask and someone should wake up..
 
 ## Roadmap
 
-## Sup-0.13 line
+## Sup-0.13 line [milestone](https://github.com/sup-heliotrope/sup/issues?milestone=3&state=closed)
 * Efforts to support Ruby 1.8 will continue on the 'line-0.13' branch. Development for Ruby 1.9 has already started to diverge.
 
-## Sup-0.14
+## Sup-0.14 [milestone](https://github.com/sup-heliotrope/sup/issues?milestone=2&state=open)
 * Continued bug fixes and stepwise feature implementations which do not break existing setups, supporting Ruby 1.9.
-* Migrate to Psych (issue #17) [X]
-* Get rid of Iconv (issue #23) [/]
-* Include maildir-syncback?
+* [X] Migrate to Psych (issue #17)
+* [X] Get rid of Iconv (issue #23)
+* [/] Update to version 2 of the gpgme gem
+* [ ] Include maildir-syncback (should be postponed to second release)
 
 ## Sup-future
-* Support Ruby 2.0.0 (milestone 2) and 1.9
+* [/] Support Ruby 2.0.0 (milestone 2) and 1.9 (fails on RMail).
 * Remove all deprecated and abandoned dependencies and components:
   * Switch to Mail from RMail
-* Implement IMAP syncback support ([[Development:-Maildir-SyncBack]])
-* Update to version 2 of the gpgme gem
-* Get UTF-8 encoding right ([[Development:-UTF-8]])
+* [/] Implement IMAP syncback support ([[Development:-Maildir-SyncBack]])
+* [X] Get UTF-8 encoding right ([[Development:-UTF-8]]) (the struggle will continue..)
 
 ## Roles and tasks
 This list shows who is the main person responsible for each task. The responsibility may be shared and we hope several people will contribute to each:
 
-- Getting a release of sup-0.13 (for ruby 1.8 and ruby 1.9): maintainers
+- Releasing sups!: maintainers
 - Managing the 'maildir-sync' branch: @ericweikl + maintainers
 - Home page: @jof + maintainers
 - Setting up a consistent infrastructure: maintainers
-- Managing the 'sup-two' branch: maintainers
+
