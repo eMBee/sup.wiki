@@ -95,5 +95,4 @@ Note that install sup via both your native package manager and instructions from
 ## Meta
 
 * The original Sup wiki was lost, more infomation: [[OriginalWiki]]
-* [[Editing This Damn Wiki]]
 * [[Why sup ?|Philosophy]] A philosophical statement by the original creator, [[William Morgan|http://masanjin.net/]] on why sup was born.
