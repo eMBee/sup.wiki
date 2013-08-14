@@ -2,5 +2,13 @@ With the sup release 0.14 some major changes require some migration (and caution
 
 1. Use [sup-dump](https://github.com/sup-heliotrope/sup/wiki/Backing-up-the-index) to back up the index.
 2. Back up your ~/.sup directory
+3. Upgrade sup
 
-Sup 0.14 uses Psych for storing YAML documents (the format of Sup's configuration files), after upgrading to Sup 0.14 use the migration utility ```sup-psych-ify-config-files``` to update the format of the ```.sup/sources.yaml``` file. If something goes wrong, you probably need to manually re-add the sources (make sure that the source IDs match the old configuration!).
+## Migration
+Sup 0.14 uses Psych for storing YAML documents (the format of Sup's configuration files), after upgrading to Sup 0.14 use the migration utility 
+
+1. ```sup-psych-ify-config-files``` 
+
+to update the format of the ```.sup/sources.yaml``` file. If something goes wrong, you probably need to manually re-add the sources (make sure that the source IDs match the old configuration!).
+
+That's it!
