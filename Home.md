@@ -32,6 +32,9 @@ Note that install sup via both your native package manager and instructions from
 * [[Configuration Options]]
 * [[Searching your mail]]
 
+### Release specific instructions
+* [[Migration-0.13-to-0.14]]
+
 ## Configuring the way email leaves
 
 * [[msmtp]]
