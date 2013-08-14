@@ -43,6 +43,7 @@ Note that install sup via both your native package manager and instructions from
 ## Configuring the way email is retrieved
 
 * [[OfflineIMAP]]
+* [[mbsync/isync]]
 
 ## Advanced Usage
 
