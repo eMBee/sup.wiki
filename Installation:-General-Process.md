@@ -30,7 +30,7 @@ You can install Ruby via either your system's native package manager or
 ## Rubygems
 
 [Rubygems] is the package manager for Ruby. It is distributed with Ruby
-since 1.9+.
+since 1.9+. Make sure you have a version >= 2.0.2 because earlier versions had a bug.
 
 ## Rake
 
