@@ -9,6 +9,9 @@ Or you can refer to the [[general installation process|Installation:-General-Pro
 
 Note that install sup via both your native package manager and instructions from this wiki will probably cause problems.
 
+#### Migration and release specific instructions
+* [[Migration-0.13-to-0.14]]
+
 ### Platform specific instructions
 
 * [[Debian / Ubuntu|Installation:-Debian-and-Ubuntu]]
@@ -31,9 +34,6 @@ Note that install sup via both your native package manager and instructions from
 * [[Keyboard Reference]]
 * [[Configuration Options]]
 * [[Searching your mail]]
-
-### Release specific instructions
-* [[Migration-0.13-to-0.14]]
 
 ## Configuring the way email leaves
 
