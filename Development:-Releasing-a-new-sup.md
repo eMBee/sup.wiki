@@ -12,3 +12,4 @@ Checklist:
 * Push branches and tag
 * Create gem (set environment variable REL to the new version number)
 * Upload gem
+* Announce the release to sup-talk and sup-devel
