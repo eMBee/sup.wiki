@@ -1,7 +1,7 @@
 With the sup release 0.14 some major changes require some migration (and cautionary steps). First of all, if you haven't already done it: backup your index and preferable the whole .sup directory. To be able to use sup 0.14 you need to run Ruby 1.9 (Ruby 2.0.0 is still broken because of RMail).
 
 1. Use [sup-dump](https://github.com/sup-heliotrope/sup/wiki/Backing-up-the-index) to back up the index.
-2. Back up your ~/.sup directory
+2. Back up your ~/.sup directory (with config files and index)
 3. Upgrade sup
 
 ## Migration
