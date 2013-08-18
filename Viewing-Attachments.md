@@ -1,12 +1,15 @@
 Here is an example of how to read HTML only emails, using the
 `mime-decode.rb` hook:
 
+    require 'shellwords'
     unless sibling_types.member? "text/plain"
       case content_type
       when "text/html"
-        `/usr/bin/w3m -dump -T #{content_type} '#{filename}'`
+        `/usr/bin/w3m -dump -T #{content_type} '#{Shellwords.escape filename}'`
       end
     end
+
+the Shellwords.escape is to prevent any commands to be injected from incoming mail. Be careful that all hooks taking input from mail are written so that no commands can be passed to them.
 
 Here is the documentation for the hook:
 
