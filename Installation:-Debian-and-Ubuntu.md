@@ -11,7 +11,7 @@ apt-get install build-essential libncursesw5-dev libncurses5-dev uuid-dev zlib1g
 
 ## Install Ruby, Rubygems, and Rake
 
-  - Install system Ruby: run `apt-get install ruby rubygems rake`.
+  - Install system Ruby: run `apt-get install ruby-full rubygems rake`.
   - _Or_ install Ruby via [rvm] or [rbenv].
 
 ## `rake1.8` issue
