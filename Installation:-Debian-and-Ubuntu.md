@@ -3,7 +3,7 @@ and Debian.
 
 You might want to prepend commands with sudo where root access is needed.
 
-## Install system packages
+## Install required system packages
 
 ```bash
 apt-get install build-essential libncursesw5-dev libncurses5-dev uuid-dev zlib1g-dev
@@ -11,22 +11,8 @@ apt-get install build-essential libncursesw5-dev libncurses5-dev uuid-dev zlib1g
 
 ## Install Ruby, Rubygems, and Rake
 
-  - Install system Ruby: run `apt-get install ruby1.9.1-full`.
-
-    Note: It is highly recommended to use Ruby 1.9.x instead of 1.8.x.
-    But currently running sup on 1.8.7 is supported as well.
-    In this case you'll need to install Ruby by running 
-
-    ```bash
-    # On Ubuntu:
-    apt-get install ruby1.8-full rubygems rake
-    # On Debian 6.0:
-    apt-get install ruby-full rubygems rake
-    ```
-
-    And replace `1.9.1` in following instructions with `1.8`.
-
-  - Install Ruby via [rvm] or [rbenv]. Note that sup 0.13.x doesn't run on Ruby 2.0.
+  - Install system Ruby: run `apt-get install ruby rubygems rake`.
+  - _Or_ install Ruby via [rvm] or [rbenv].
 
 ## `rake1.8` issue
 
