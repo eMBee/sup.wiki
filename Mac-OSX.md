@@ -80,5 +80,6 @@ run sup -l and make sure your version of sup supports the mime-view
 hook.. if so:
 set your \~/.sup/hooks/mime-view.rb file to:
 
-     `open '#{filename}'`
+     require 'shellwords'
+     open '#{Shellwords.escape filename}'
 
