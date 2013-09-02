@@ -24,7 +24,6 @@ A useful tutorial for setting up homebrew with rvm and everything can be found a
 
 ### Troubleshooting ncurses issues
 * Make sure you have no other ncurses gems installed ([#69](https://github.com/sup-heliotrope/sup/issues/69))
-* If you want to use [[OfflineIMAP]] (also availble in homebrew) you _might_ need to use [an updated version of python](http://lists.alioth.debian.org/pipermail/offlineimap-project/2012-June/004075.html).
 
 ## Sending Mail
 
@@ -32,7 +31,9 @@ A useful tutorial for setting up homebrew with rvm and everything can be found a
 
 Or [setup your postfix similar to this](http://linsec.ca/Using_mutt_on_OS_X#mailcap)
 
+## Receiving Mail
 
+If you want to use [[OfflineIMAP]] (also availble in homebrew) you _might_ need to use [an updated version of python](http://lists.alioth.debian.org/pipermail/offlineimap-project/2012-June/004075.html).
 
 ## Command completion from OS X Address Book
 
