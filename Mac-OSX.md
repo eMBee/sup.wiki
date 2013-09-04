@@ -29,7 +29,12 @@ A useful tutorial for setting up homebrew with rvm and everything can be found a
 
 [Homebrew](http://mxcl.github.io/homebrew/) or [MacPorts](http://www.macports.org/) are package managers and software distribution systems. You can use MacPorts or Homebrew to install one of the null mailers (ssmtp, msmtp) discussed in this wiki.
 
-Or [setup your postfix similar to this](http://linsec.ca/Using_mutt_on_OS_X#mailcap)
+Or [setup your postfix similar to this](http://linsec.ca/Using_mutt_on_OS_X#mailcap).
+
+### Msmtp Mac specific notes
+To get SSL certificates set up you can use `curl-ca-bundle` available in homebrew and set your tls_trust_file to:
+  
+  `tls_trust_file /usr/local/opt/curl-ca-bundle/share/ca-bundle.crt`
 
 ## Receiving Mail
 
