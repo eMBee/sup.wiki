@@ -7,7 +7,7 @@ Sup is an email client written in Ruby, originally by William Morgan, but now ma
 See below for platform specific instructions.
 Or you can refer to the [[general installation process|Installation:-General-Process]].
 
-Note that install sup via both your native package manager and instructions from this wiki will probably cause problems.
+Note that installing sup via both your native package manager and using instructions from this wiki will probably cause problems.
 
 #### Migration and release specific instructions
 * [[Migration-0.13-to-0.14]]
