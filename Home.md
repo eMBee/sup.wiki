@@ -82,7 +82,6 @@ Note that installing sup via both your native package manager and using instruct
 
 * [[Development]]
 * [[Contributing]]
-* [[Wishlist]]
 * [[Running from git]]
 * [[Heliotrope and Turnsole]]
 
