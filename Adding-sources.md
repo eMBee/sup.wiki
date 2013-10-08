@@ -20,13 +20,14 @@ For Maildir folders, use the form:
     maildir://<path to Maildir directory>
 
 Options are:
-            --archive, -a:   Automatically archive all new messages from these sources.
-            --unusual, -u:   Do not automatically poll these sources for new messages.
-         --labels, -l <s>:   A comma-separated set of labels to apply to all messages from this source
-          --force-new, -f:   Create a new account for this source, even if one already exists.
-  --force-account, -o <s>:   Reuse previously defined account user@hostname.
-            --version, -v:   Print version and exit
-               --help, -h:   Show this message
+                    --archive, -a:   Automatically archive all new messages from these sources.
+                    --unusual, -u:   Do not automatically poll these sources for new messages.
+  --sync-back, --no-sync-back, -s:   Synchronize status flags back into messages, defaults to true (Maildir sources only). (Default: true)
+                 --labels, -l <s>:   A comma-separated set of labels to apply to all messages from this source
+                  --force-new, -f:   Create a new account for this source, even if one already exists.
+          --force-account, -o <s>:   Reuse previously defined account user@hostname.
+                    --version, -v:   Print version and exit
+                       --help, -h:   Show this message
 ```
 For example, to add a new maildir source:
 ```shell
