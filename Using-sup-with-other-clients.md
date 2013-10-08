@@ -15,7 +15,7 @@ To enable two-way synchronization, you need to do two things:
 
 ### Step 0: Backup
 
-Although no problems are expected during these steps, it's always a good idea to perform a backup when trying something new with your mail :-) Since any changes will be reflected back to your server, cautious users may also want to disable OfflineIMAP (if they're using it) and check they are happy with the result first before enabling OfflineIMAP again.
+Although no problems are expected during these steps, it's always a good idea to perform a backup when trying something new with your mail. Since any changes will be reflected back to your server, cautious users may also want to disable OfflineIMAP (if they're using it) or back up e-mails and check they are happy with the result first before enabling OfflineIMAP again. 
 
 ### Step 1: Configuration 
 
@@ -68,13 +68,13 @@ If the setting is `true` or missing, synchronization will be performed.
 
 ## Troubleshooting
 
-### I keep getting startup warnings even though I ran sync_back_to_maildir!
+### I keep getting startup warnings even though I ran sup-sync-back-maildir!
 
-Running `sync_back_to_maildir` without parameters only synchronizes "usual" sources. If you have Maildir sources with `usual: false`, you need to pass these as parameters to `sync_back_to_maildir`.
+Running `sup-sync-back-maildir` without parameters only synchronizes "usual" sources. If you have Maildir sources with `usual: false`, you need to pass these as parameters to `sup-sync-back-maildir`.
 
-### Something went wrong during sync_back_to_maildir - can I run it again?
+### Something went wrong during sup-sync-back-maildir - can I run it again?
 
-Yes. The master state is in sup and is only written to your Maildir sources via `sync_back_to_maildir`. You can perform this several times - the result should always be OK. Just keep in mind that any changes performed outside of sup between runs - e.g. via GMail - will be lost. 
+Yes. The master state is in sup and is only written to your Maildir sources via `sup-sync-back-maildir`. You can perform this several times - the result should always be OK. Just keep in mind that any changes performed outside of sup between runs - e.g. via GMail - will be lost. 
 
 ### I told sup to stop complaining about unsynchronized accounts, but I'd like to enable it again!
 
