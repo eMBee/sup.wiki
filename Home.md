@@ -34,6 +34,7 @@ Note that installing sup via both your native package manager and using instruct
 * [[Keyboard Reference]]
 * [[Configuration Options]]
 * [[Searching your mail]]
+* [[Secure usage of Sup]]
 
 ## Configuring the way email leaves
 
