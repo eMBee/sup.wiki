@@ -1,3 +1,5 @@
+> TODO: Delete [[Maildir-syncback]] when this goes live.
+
 If you use sup as the only means to access your mail, the default settings are fine. However, if you want to access your mail both via sup and, for example Google Mail, you will notice a problem: even though you read your mail in sup or star messages, these changes will not appear in the GMail interface. To do so, you need to enable two-way synchronization between your local Maildir source and sup, a.k.a. Maildir syncback.
 
 ## How does it work?
