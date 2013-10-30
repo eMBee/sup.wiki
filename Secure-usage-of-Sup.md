@@ -1,4 +1,4 @@
-We are not aware of anyone having had their Sup exploited yet, but there are some important concerns that you must have when setting up Sup or writing custom hooks.
+We are not aware of anyone having had their Sup exploited yet, but there are some important concerns that you need to think about when setting up Sup or writing custom hooks.
 
 ## Security bulletins
 
