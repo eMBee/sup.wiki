@@ -72,10 +72,6 @@ Note that installing sup via both your native package manager and using instruct
 * [[Thunderbird Import]]
 * [[Backing up the index]]
 
-## Experimental Features
-
-* [[Maildir Syncback]]
-
 ## Troubleshooting and Known Issues
 
 * [[UTF-8 issues]]
