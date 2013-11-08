@@ -11,7 +11,7 @@ Note that installing sup via both your native package manager and using instruct
 
 #### Migration and release specific instructions
 * [[Migration-0.13-to-0.14]] (or later)
-* [[Using sup with other clients]] - optional maildir syncback (when upgrading to 0.15)
+* [[Using Sup with other clients]] (when upgrading to 0.15: optional maildir flag/state synchronization)
 
 ### Platform specific instructions
 
@@ -36,7 +36,7 @@ Note that installing sup via both your native package manager and using instruct
 * [[Configuration Options]]
 * [[Searching your mail]]
 * [[Secure usage of Sup]]
-* [[Using sup with other clients]] (Maildir Syncback)
+* [[Using Sup with other clients]] (Maildir flag/state synchronization)
 
 ## Configuring the way email leaves
 
