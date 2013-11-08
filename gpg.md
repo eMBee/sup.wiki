@@ -13,11 +13,12 @@ where NUMERICKEYID can be obtained from gpg --list-keys if you don't already kno
 Further information regarding how sup handles gpg integration may be gleaned from `crypto.rb`
 
 ## Activation
-GPG isn't built-in in sup. As of version 0.13, it uses [the gpgme gem](https://github.com/ueno/ruby-gpgme) with the specific 1.0.8 version because of API breaking changes in later versions. If you want to enable GPG, install the specific gpg gem : 
+GPG can be optionally enabled by installing [the gpgme gem](https://github.com/ueno/ruby-gpgme). If you want to enable GPG, install the specific gpg gem : 
 
 ```shell
-gem i gpgme -v 1.0.8
+gem i gpgme
 ```
+
 ## Using pinentry-curses (GPG-agent without a new graphical window)
 
 Starting from the [next branch of sup at 2009-10-11](http://gitorious.org/sup/mainline/commit/4812245a2f975370290fb4235b05e9eca793e318) you can use pinentry-curses without messing up sup’s curses interface.
@@ -38,33 +39,7 @@ Alternatively, you can just re-login to X (the gpg-agent is usually started with
 
 ## Relevant Hooks
 
-Trusting all keys for sending
-
-This changes after sup 0.12 (released January 2011. Up to, and including, sup 0.12, you should use the gpg-args hook. After sup 0.12 was released, code was merged to use the gpgme gem. From that point on you should use the gpg-options hook.
-
-If you haven't verified many keys, it's useful to be able to trust all the keys in your keyring. Up to sup 0.12, this can be achieved by adding a hook in the file ~/.sup/hooks/gpg-args.rb
-
-    gpg-args
-    --------
-    File: /home/user/.sup/hooks/gpg-args.rb
-    Runs before gpg is executed, allowing you to modify the arguments (most
-    likely you would want to add something to certain commands, like
-    --trust-model always to signing/encrypting a message, but who knows).
-
-    Variables:
-    args: arguments for running GPG
-
-    Return value: the arguments for running GPG
-
-Example Hook:
-
-    if args =~ /--encrypt/
-      "--trust-model always #{args}"
-    else
-      args
-    end
-
-After sup 0.12, this can be achieved by adding a hook in the file ~/.sup/hooks/gpg-options.rb
+Trusting all keys for sending, this can be achieved by adding a hook in the file ~/.sup/hooks/gpg-options.rb
 
     gpg-options
     --------
@@ -169,3 +144,5 @@ As of March 9, 2010, sup seems to ignore the ":gpgkey:" setting and just use the
 As of sup 0.12 (released January 2011) the ":gpgkey:" option has been re-introduced.
 
 After sup 0.12, sup has moved to using the gpgme gem instead of the gpg binary. To install the gem on ubuntu you should install the libgpgme11-dev package and then "gem install gpgme".
+
+After sup 0.14, we now support the latest gpgme gem.
