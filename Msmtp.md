@@ -15,7 +15,7 @@ change the send line in your config.yaml to
 and msmtpQ will queue the mail for you.
 
 msmtpq is the send script, invoced as msmtpq -r to flush all mail.
-I'm using in in conjunction with [incron](incron.sourceforge.net) and a short wrapper script:
+I'm using in in conjunction with [incron](http://incron.sourceforge.net) and a short wrapper script:
 incrontab:
 ```sh
 /home/me/.msmtp.queue IN_CLOSE_WRITE /path/to/msmtp_wrapper.sh $@/$#
