@@ -10,7 +10,7 @@ th q/Q stands for queue, they are bash scripts implementing a mail send queue.
 After putting them on a directory on your path and making them executable (chmod +x),
 change the send line in your config.yaml to
 ```yaml
-msmtpQ --account=account_name -t
+  :sendmail: msmtpQ --account=account_name -t
 ```
 and msmtpQ will queue the mail for you.
 
