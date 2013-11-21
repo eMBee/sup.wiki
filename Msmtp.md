@@ -12,6 +12,7 @@ They come in two flavours, the original [msmtpqueue](http://sourceforge.net/p/ms
 After putting msmtpq and msmtp-queue in a directory on your path and making them executable (chmod +x)
 change the sendmail lines in your config.yaml to
 ```yaml
+file: .sup/.config.yaml
   :sendmail: msmtpq --account=account_name -t
 ```
 and msmtpq will queue the mail for you.
@@ -19,12 +20,13 @@ and msmtpq will queue the mail for you.
 To flush the queue to your provider, invoke `msmtp-queue -r` by your favorite tools like cron, at, in your start scripts, .bashrc...
 
 I'm using it with [incron](http://incron.sourceforge.net) and a short wrapper script:
-incrontab:
 ```sh
+file: incrontab
 /home/me/.msmtp.queue IN_CLOSE_WRITE /path/to/msmtp_wrapper.sh $@/$#
 ```
-and msmtp_wrapper.sh:
+
 ```sh
+file: msmtpq_wrapper.sh
 #!/bin/bash
 # wrapper around msmtp-queue -r for use with incron.
 # otherwise first call to msmtpq fails due to missing *.msmtp file,
