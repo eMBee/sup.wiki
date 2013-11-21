@@ -16,7 +16,7 @@ change the sendmail lines in your config.yaml to
 ```
 and msmtpq will queue the mail for you.
 
-To flush the queue to your provider, invoke msmtp-queue -r by your favorite tools like cron, at, in your start scripts, .bashrc...
+To flush the queue to your provider, invoke `msmtp-queue -r` by your favorite tools like cron, at, in your start scripts, .bashrc...
 
 I'm using it with [incron](http://incron.sourceforge.net) and a short wrapper script:
 incrontab:
