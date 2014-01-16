@@ -33,9 +33,6 @@ These determine which fields you're asked for when composing and
 (except for subject) forwarding messages.
 
 
-      :hidden_alternates
-
-If you want to specify alternates for an account, but do not want them to be visible in the account selector, add them to [```:hidden_alternates```](https://github.com/sup-heliotrope/sup/pull/189) (they should not be listed in ```:alternates``` as well).
 
 Configuring multiple accounts to work intelligently with the Reply
 function has its own section: [[MultipleAccountsAndReply]]
