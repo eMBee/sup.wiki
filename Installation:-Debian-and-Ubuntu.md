@@ -1,4 +1,4 @@
-This page describes how to install sup 0.13.x on recent versions of Ubuntu
+This page describes how to install sup on recent versions of Ubuntu
 and Debian.
 
 You might want to prepend commands with sudo where root access is needed.
