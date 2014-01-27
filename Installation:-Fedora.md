@@ -15,8 +15,7 @@ yum install gcc gcc-c++ ncurses-devel libuuid-devel libuuid zlib-devel
 
 Or:
 
-  - Install Ruby via [rvm] or [rbenv]. Note that sup 0.13.x doesn't run on
-    Ruby 2.0 yet. 1.9.3 is recommended.
+  - Install Ruby via [rvm] or [rbenv].
 
 ## Install sup via rubygems
 
