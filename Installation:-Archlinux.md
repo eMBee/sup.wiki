@@ -11,12 +11,7 @@ pacman -S base-devel
 
 ## Install Ruby, Rubygems and Rake
 
-Unfortunately sup doesn't run on Ruby 2.0
-which is in Archlinux's official repository.
-You'll have to install a lower version Ruby via [rvm] or [rbenv].
-
-For now it is recommended to use Ruby 1.9.3 to run sup.
-But development to make sup run on Ruby 2.0 is [[on the way|Development#Sup-0.14]].
+Ruby 2.0 support is getting ready, if something doesn't work try ruby 1.9, e.g. through [rvm] or [rbenv].
 
 ## Install sup via rubygems
 
