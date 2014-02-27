@@ -33,9 +33,24 @@ A useful tutorial for setting up homebrew with rvm and everything can be found a
 Or [setup your postfix similar to this](http://linsec.ca/Using_mutt_on_OS_X#mailcap).
 
 ### Msmtp Mac specific notes
-To get SSL certificates set up you can use `curl-ca-bundle` available in homebrew and set your tls_trust_file to:
-  
-  `tls_trust_file /usr/local/opt/curl-ca-bundle/share/ca-bundle.crt`
+
+Install msmtp with `brew install msmtp` and create the `.msmtprc` file in your $HOME. Here is a basic msmtp configuration:
+
+```
+account        gmail
+host           smtp.gmail.com
+port           587
+protocol       smtp
+auth           on
+from           your.address@gmail.com
+user           your.address@gmail.com
+```
+
+To get SSL certificates set up, add the following lines to your `.msmtprc`:
+```
+tls            on
+tls_trust_file /usr/local/opt/curl-ca-bundle/share/ca-bundle.crt
+```
 
 ## Receiving Mail
 
@@ -79,4 +94,3 @@ installed.
       contacts = db.execute(sql).map {|c| "#{c[1]} #{c[2]} #{c[3]} <#{c[0]}>" }
     end
     contacts
-
