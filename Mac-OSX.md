@@ -56,6 +56,31 @@ tls_trust_file /usr/local/opt/curl-ca-bundle/share/ca-bundle.crt
 
 If you want to use [[OfflineIMAP]] (also availble in homebrew) you _might_ need to use [an updated version of python](http://lists.alioth.debian.org/pipermail/offlineimap-project/2012-June/004075.html).
 
+If you want to use [[Mbsync]] (available on Homebrew), install it with `brew install isync` and create the appropriate configuration file `.mbsyncrc` in your $HOME:
+```
+IMAPAccount          'your_mail_provider' # or whatever you wanna name your account
+Host                 imap.mail.com
+User                 your_address@mail.com
+Pass                 your_password
+UseIMAPS             yes
+
+IMAPStore            'your_mail_provider'_remote 
+Account              'your_mail_provider' # or whatever you named it in the first line
+
+MaildirStore         'your_mail_provider'_local
+Path                 $HOME/Mail # path where you wanna store your mails locally
+Inbox                $HOME/Mail/Inbox # check in your $HOME/Mail how your inbox is named, it can vary depending on your email provider
+
+Channel              'your_email_provider' # or whatever you named your account
+Master               :'your_mail_provider'_remote:
+Slave                :'your_mail_provider'_local:
+Patterns             * # wildcard to synchronise our entire mailbox
+Create               Slave # this will create the appropriate folders locally
+Syncstate            * # to store the sync state of each folders in each folder separately
+```
+
+Now you can download your mails locally with `mbsync 'name_of_Channel'`.
+
 ## Command completion from OS X Address Book
 
 run sup -l and make sure your version of sup supports the
