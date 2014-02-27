@@ -56,7 +56,7 @@ tls_trust_file /usr/local/opt/curl-ca-bundle/share/ca-bundle.crt
 
 If you want to use [[OfflineIMAP]] (also availble in homebrew) you _might_ need to use [an updated version of python](http://lists.alioth.debian.org/pipermail/offlineimap-project/2012-June/004075.html).
 
-If you want to use [[Mbsync]] (available on Homebrew), install it with `brew install isync` and create the appropriate configuration file `.mbsyncrc` in your $HOME:
+If you want to use [[mbsync/isync]] (available on Homebrew), install it with `brew install isync` and create the appropriate configuration file `.mbsyncrc` in your $HOME:
 ```
 IMAPAccount          'your_mail_provider' # or whatever you wanna name your account
 Host                 imap.mail.com
