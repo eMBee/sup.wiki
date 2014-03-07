@@ -93,7 +93,7 @@ You can also make it conditional on any part of the header. So you might do:
 In ruby versions later than 1.8 grep is no longer applicable to strings. Therefore this can be used:
 
     sign_addresses = `gpg --list-keys`.split("\n").grep(/<(.*)>/){$1}
-    crypto_selector.set_to :sign_and_encrypt if not sign_addresses.select{|a| header["To"].include?(a) }.empty?
+    crypto_selector.set_to :sign_and_encrypt if not sign_addresses.select{|a| header["To"].to_s.include?(a) }.empty?
 
 Note that header["To"] is an array when using reply-mode, but a string if you are composing a new message, so using to_s ensures you have a string before trying a regular expression match.
 
@@ -102,7 +102,7 @@ Below is a crypto-mode hook fragment so sup will default to Sign when it has sel
 Use case is an occasionally used address for outgoing mail which is not associated with your private key and which only posts to a mailing list which complains about signed email anyway.
 
     sign_addresses = `gpg -K`.grep(/<(.*)>/){$1}
-    crypto_selector.set_to :sign if not sign_addresses.select{|a| header["From"].to_s.include?(a) }.empty?
+    crypto_selector.set_to :sign if not sign_addresses.select{|a| header["From"].include?(a) }.empty?
 
 ## Sending encrypted mail to mailing lists
 
