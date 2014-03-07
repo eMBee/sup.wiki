@@ -102,7 +102,7 @@ Below is a crypto-mode hook fragment so sup will default to Sign when it has sel
 Use case is an occasionally used address for outgoing mail which is not associated with your private key and which only posts to a mailing list which complains about signed email anyway.
 
     sign_addresses = `gpg -K`.grep(/<(.*)>/){$1}
-    crypto_selector.set_to :sign if not sign_addresses.select{|a| header["From"].include?(a) }.empty?
+    crypto_selector.set_to :sign if not sign_addresses.select{|a| header["From"].to_s.include?(a) }.empty?
 
 ## Sending encrypted mail to mailing lists
 
