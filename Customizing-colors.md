@@ -162,4 +162,4 @@ Note: the above file content can be generated like this:
 
 ## Full Color Schemes
 
-* Markus Klinik's vim wombat-based: <https://gist.github.com/5long/5677801>
+* Markus Klinik's vim wombat-based: <https://github.com/mklinik/sup-colorscheme-wombat>
