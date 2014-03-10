@@ -6,7 +6,10 @@ them.
 ## Full Color Schemes
 
 * Markus Klinik's vim wombat-based: <https://github.com/mklinik/sup-colorscheme-wombat>
-* Default: a yaml file with the default color scheme can be generated like this:
+  ![wombat: index-mode screenshot](https://raw.github.com/mklinik/sup-colorscheme-wombat/master/screenshots/index-view.png)
+
+### Default 
+A yaml file with the default color scheme can be generated like this:
 `ruby -I lib -r sup/colormap.rb -r yaml -e 'puts Redwood::Colormap::DEFAULT_COLORS.to_yaml'`
 
 The default settings would look like this:
