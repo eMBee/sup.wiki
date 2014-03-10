@@ -1,4 +1,15 @@
-The default colors can be overridden by adding entries to `$HOME/.sup/colors.yaml`. This file does not exist and must be created by the user. The default settings would look like this:
+The default colors can be overridden by adding entries to
+`$HOME/.sup/colors.yaml`. This file does not exist and must be created by the
+user.  Only overridden values need to be added to `colors.yaml`, not all of
+them.
+
+## Full Color Schemes
+
+* Markus Klinik's vim wombat-based: <https://github.com/mklinik/sup-colorscheme-wombat>
+* Default: a yaml file with the default color scheme can be generated like this:
+`ruby -I lib -r sup/colormap.rb -r yaml -e 'puts Redwood::Colormap::DEFAULT_COLORS.to_yaml'`
+
+The default settings would look like this:
 
 ```yaml
 ---
@@ -154,12 +165,3 @@ The default colors can be overridden by adding entries to `$HOME/.sup/colors.yam
   :fg: white
   :bg: default
 ```
-
-As stated previously, only overridden values need to be added to `colors.yaml`, not all of them.
-
-Note: the above file content can be generated like this:
-`ruby -I lib -r sup/colormap.rb -r yaml -e 'puts Redwood::Colormap::DEFAULT_COLORS.to_yaml'`
-
-## Full Color Schemes
-
-* Markus Klinik's vim wombat-based: <https://github.com/mklinik/sup-colorscheme-wombat>
