@@ -6,7 +6,7 @@ You might want to prepend commands with sudo where root access is needed.
 ## Install required system packages
 
 ```bash
-apt-get install build-essential libncursesw5-dev libncurses5-dev uuid-dev zlib1g-dev
+apt-get install build-essential libncursesw5-dev uuid-dev zlib1g-dev
 ```
 
 ## Install Ruby, Rubygems, and Rake
