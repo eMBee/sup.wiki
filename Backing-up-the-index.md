@@ -15,3 +15,6 @@ echo done
 ```
 
 which puts the backups in the directory ```~/.backup/sup```.
+
+## Full copy of sup state
+All of sups files are stored in ```~/.sup```, if you want to back up the full state of sup make a copy of your ```~/.sup``` directory. The _mail_ files are not covered by this, if you are using any of the sync back functionality of sup, your mail files might be modified. Back those up accordingly to how you store them.
