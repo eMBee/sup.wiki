@@ -9,9 +9,11 @@ The original discussion is available here: http://rubyforge.org/pipermail/sup-de
 Where also an example setup was provided: http://rubyforge.org/pipermail/sup-devel/2013-November/001458.html
 
 The steps include (starting with a _fresh_ index and sup config):
+
 1. Set up offlineimap to sync your full IMAP tree with a similar config as above (also some details below):
    - utf7 to utf8 
    - sub dirs are separated by a .
+
 2. Add the root folder of your maildirs using sup-add
 3. Edit sources.yaml so that the special folders (inbox, archive, spam, deleted) have the correct maildir name
 4. Enable the experimental source and maildir creation in sources.yaml.
