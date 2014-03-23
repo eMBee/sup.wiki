@@ -14,7 +14,7 @@ The steps include (starting with a _fresh_ index and sup config):
    - utf7 to utf8 
    - sub dirs are separated by a .
 
-2. Add the root folder of your maildirs using sup-add
+2. Run sup-config and/or add the root folder of your maildirs using sup-add
 3. Edit sources.yaml so that the special folders (inbox, archive, spam, deleted) have the correct maildir name
 4. Enable the experimental source and maildir creation in sources.yaml.
 5. Run sup-sync or start sup to sync email and labels.
