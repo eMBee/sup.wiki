@@ -9,21 +9,29 @@ found in
 [sup.rb, circa line 312](https://github.com/sup-heliotrope/sup/blob/develop/lib/sup.rb#L312).(Look
 for "def load\_config filename")
 
+Configuring multiple accounts to work intelligently with the Reply
+function has its own section: [[MultipleAccountsAndReply]]
+
+### Confirm no attachments
+
      :confirm_no_attachments
 
 If true, and you use words like "attach", "attachment", or
 "attached" in your email and don't have any attachments, Sup will
-prompt you before sending.
+prompt you before sending. This will be true when a default 
+config.yaml is generated, but are considered false if not 
+explicitly specified. 
+
+### Confirm top posting
 
      :confirm_top_posting
 
 If true, and you top-post, Sup will tell you that you are a bad
 person and will prompt you to confirm that before posting.
+This will be true when a default config.yaml is generated,
+but are considered false if not explicitly specified. 
 
-Both of these will be true when a default config.yaml is generated,
-but are considered false if they're not explicitly specified. So if
-you already have a config.yaml and want these behaviors you'll have
-to add them.
+### Ask for fields
 
       :ask_for_cc
       :ask_for_bcc
@@ -32,7 +40,11 @@ to add them.
 These determine which fields you're asked for when composing and
 (except for subject) forwarding messages.
 
+### Continuous scrolling
 
+      :continuous_scrolling     
 
-Configuring multiple accounts to work intelligently with the Reply
-function has its own section: [[MultipleAccountsAndReply]]
+Continuous scrolling can is enabled when this is true. 
+By default this is false; continuous scrolling can be 
+intensive and slow down sup when viewing long threads and lists.
+
