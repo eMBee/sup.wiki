@@ -14,7 +14,7 @@ function has its own section: [[MultipleAccountsAndReply]]
 
 ### Confirm no attachments
 
-     :confirm_no_attachments
+    :confirm_no_attachments
 
 If true, and you use words like "attach", "attachment", or
 "attached" in your email and don't have any attachments, Sup will
@@ -24,7 +24,7 @@ explicitly specified.
 
 ### Confirm top posting
 
-     :confirm_top_posting
+    :confirm_top_posting
 
 If true, and you top-post, Sup will tell you that you are a bad
 person and will prompt you to confirm that before posting.
@@ -33,18 +33,18 @@ but are considered false if not explicitly specified.
 
 ### Ask for fields
 
-      :ask_for_cc
-      :ask_for_bcc
-      :ask_for_subject
+    :ask_for_cc
+    :ask_for_bcc
+    :ask_for_subject
 
 These determine which fields you're asked for when composing and
 (except for subject) forwarding messages.
 
 ### Continuous scrolling
 
-      :continuous_scrolling     
+    :continuous_scrolling     
 
-Continuous scrolling can is enabled when this is true. 
+Continuous scrolling is enabled when this is true. 
 By default this is false; continuous scrolling can be 
 intensive and slow down sup when viewing long threads and lists.
 
