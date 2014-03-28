@@ -3,6 +3,8 @@ The default colors can be overridden by adding entries to
 user.  Only overridden values need to be added to `colors.yaml`, not all of
 them.
 
+The repository [sup-colors.git](https://github.com/sup-heliotrope/sup-colors) contain a bunch of user-submitted colorschemes for sup.
+
 ## Full Color Schemes
 
 * Markus Klinik's vim wombat-based: <https://github.com/mklinik/sup-colorscheme-wombat>
