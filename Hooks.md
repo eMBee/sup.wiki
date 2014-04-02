@@ -23,7 +23,7 @@ The full list of hooks (with links to relevant pages) is:
 * mark-as-spam
 * mentions-attachments
 * mime-decode - see [[Viewing Attachments]] for an example
-* mime-view - see [[Mac OSX]] for an example
+* mime-view - see [[Viewing Attachments]] or [[Mac OSX]] for an example
 * publish
 * reply-from
 * reply-to
