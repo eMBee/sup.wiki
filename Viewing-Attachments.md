@@ -13,6 +13,7 @@ Otherwise you might open Sup up for [remote command injection](http://en.wikiped
 Here is an example of how to read HTML only emails, using the
 `mime-decode.rb` hook:
 
+```rb
     require 'shellwords'
     unless sibling_types.member? "text/plain"
       case content_type
@@ -20,6 +21,7 @@ Here is an example of how to read HTML only emails, using the
         `/usr/bin/w3m -dump -T #{content_type} #{Shellwords.escape filename}`
       end
     end
+```
 
 the Shellwords.escape is to prevent any commands to be injected from incoming mail. Be careful that all hooks taking input from mail are written so that no commands can be passed to them.
 
@@ -46,3 +48,15 @@ Here is the documentation for the hook:
 
 ## Viewing attachments
 By default Sup uses run-mailcap to open attachments on Linux and the ```open``` command on [[Mac OSX]]. Check this [thread](http://rubyforge.org/pipermail/sup-devel/2011-May/001113.html) on [sup-devel](http://rubyforge.org/pipermail/sup-devel/) for other solutions on how to view attachments and open HTML parts in a browser. Note that some of the solutions in the thread above uses quotes in an insecure way (see top of this page).
+
+The `mime-view.rb` hook can also be used to open attachments in an external viewer using [xdg-utils](http://cgit.freedesktop.org/xdg/xdg-utils/) in a way like [this (on linux)](https://github.com/gauteh/my-sup-hooks/blob/master/mime-view.rb):
+```rb
+# filename has already been shellesacped
+pid = Process.spawn("xdg-open", filename,
+                    :out => '/dev/null',
+                    :err => '/dev/null')
+
+Process.detach pid
+
+true
+```
