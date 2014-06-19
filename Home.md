@@ -71,7 +71,7 @@ Note that installing sup via both your native package manager and using instruct
 * [[Removing A Source]]
 * [[Thunderbird Import]]
 * [[Backing up the index]]
-* [Tune Ruby's GC params for a faster `sup`](https://github.com/sup-heliotrope/sup/wiki/Tune-Ruby's-GC-params-for-faster-%60sup%60``)
+* [Tune Ruby's GC params for a faster `sup`](https://github.com/sup-heliotrope/sup/wiki/Tune-Ruby's-GC-params-for-faster-%60sup%60)
 
 ## Troubleshooting and Known Issues
 
