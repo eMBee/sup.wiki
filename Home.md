@@ -88,8 +88,7 @@ Note that installing sup via both your native package manager and using instruct
 ### Elsewhere
 
 * [Sup homepage](http://supmua.org/)
-* [sup-talk mailinglist](https://groups.google.com/forum/?hl=en&fromgroups#!forum/sup-talk) General sup talk [ [signup](http://rubyforge.org/mailman/listinfo/sup-talk) ]
-* [sup-devel mailinglist](http://rubyforge.org/pipermail/sup-devel/) Development specific talk
+* [supmua mailinglist](https://groups.google.com/forum/#!forum/supmua) General, development and announcements for sup. Subscribe through archive or send an email to: supmua+subscribe@googlegroups.com (our old lists were closed with the shut down of Rubyforge)
 * IRC, #sup @ freenode.net
 
 ## Meta
