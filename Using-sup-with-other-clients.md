@@ -19,7 +19,7 @@ Although no problems are expected during these steps, it's always a good idea to
 
 ### Step 1: Configuration 
 
-sup needs to be already set up correctly. If you're a new user, plese have a look at the [New User Guide](https://github.com/sup-heliotrope/sup/wiki/New-User-Guide) first.
+sup needs to be already set up correctly. If you're a new user, please have a look at the [New User Guide](https://github.com/sup-heliotrope/sup/wiki/New-User-Guide) first.
 
 Make sure sup is not running and open the file `$HOME/.sup/config.yaml`. Check if you have the following setting:
 ```yaml
