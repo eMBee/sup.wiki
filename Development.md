@@ -16,8 +16,7 @@
 * [[Contributing]]
 
 ## Community
-* [sup-devel mailinglist](http://rubyforge.org/pipermail/sup-devel/) Development specific talk
-* Also check out the sup-talk list
+* [Mailinglist](https://github.com/sup-heliotrope/sup/wiki#elsewhere)
 * The irc channel #sup @ freenode is the place to idle, ask and someone should wake up..
 
 ## Roadmap
