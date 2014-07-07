@@ -9,6 +9,7 @@ The full list of hooks (with links to relevant pages) is:
 * before-edit
 * before-poll - see [[Triggering Mail Collection]] for an example.
 * bounce-command
+* check-attachment
 * crypto-mode - see [[GPG]] for more info
 * custom-search
 * detailed-headers
@@ -119,6 +120,17 @@ Here is the full output of `sup --list-hooks`:
       A string representing the command to pipe the mail into.  This
       should include the entire command except for the destination addresses,
       which will be appended by sup.
+
+    check-attachment
+    ----------------
+    File: ~/.sup/hooks/check-attachment.rb
+    Do checks on the attachment filename
+    Variables:
+      filename: the name of the attachment
+    Return value:
+      A String (single line) containing a message why this attachment is not optimal
+      to be attached.
+      If it is ok just return an empty string or nil
 
     crypto-mode
     -----------
