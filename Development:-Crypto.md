@@ -5,8 +5,8 @@ The test keys used for testing the crypto suite expires after one year, to regen
 2. Export key
 3. Move keyrings to receiver_*.gpg
 4. Generate sender keys for email: sup-test-1@foo.bar (no password)
-5. Import receiver key and 'trust' it.
-6. Update test/gnupg_test_home/gpg.conf with deafult-key to represent
-   the new sender key.
+5. Import receiver key and 'trust' it (trust probably not needed because of trust-model in gpg.conf).
+
+or check the script regen_keys.sh in test/gnupg_test_home/.
 
 Check [PR55](https://github.com/sup-heliotrope/sup/pull/55) for more information.
