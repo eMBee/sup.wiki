@@ -1,5 +1,5 @@
 % SUP(1) Sup User Manual
-% Author X, Author Y
+% Sup was originally written by William Morgan <wmorgan-sup@masanjin.net> and is now developed and maintained by the Sup developers.
 % April 8, 2014
 
 # NAME
