@@ -42,6 +42,17 @@ It presents an interface of a list of threads, which are each hierarchical colle
 -h, \--help
 :   Show brief help message
 
+# FILES
+
+$HOME/.sup/config.yaml
+:   Configuration file for Sup
+
+$HOME/.sup/sources.yaml
+:   Configuration file for Sup mail sources
+
+$HOME/.sup/colors.yaml
+:   Color theme for Sup
+
 # SEE ALSO
 
 mail(1), sup-add(1), sup-config(1), sup-dump(1), sup-import-dump(1),
