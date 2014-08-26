@@ -1,5 +1,5 @@
 % SUP-TWEAK-LABELS(1) Sup User Manuel
-% Sup was originally written by William Morgan <wmorgan-sup@masanjin.net> and is now developed and maintained by the Sup developers.
+% Sup was originally written by William Morgan <wmorgan-sup@masanjin.net> and is now developed and maintained by the Sup developers
 % April 9, 2012
 
 # NAME
