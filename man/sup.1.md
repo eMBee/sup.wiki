@@ -59,8 +59,6 @@ mail(1), sup-add(1), sup-config(1), sup-dump(1), sup-import-dump(1),
 sup-recover-sources(1), sup-sync(1), sup-sync-back-maildir(1),
 sup-tweak-labels(1)
 
-The sup web page <http://supmua.org/>.
-
 # REPORTING BUGS
 
 You are welcome to submit bug reports to the Sup issue tracker, located at
