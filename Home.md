@@ -20,6 +20,7 @@ Note that installing sup via both your native package manager and using instruct
 * [[Archlinux|Installation:-Archlinux]]
 * [[Mac OSX]]
 * [[FreeBSD|Installation:-FreeBSD]]
+* [[OpenBSD|Installation:-OpenBSD]]
 * Windows: Not supported.
 
 > Note: We would like to encourage users of sup to contribute to and edit this wiki. If you
