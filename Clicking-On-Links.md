@@ -1,0 +1,1 @@
+Sup does not have any special support for clicking on links within an email. Many terminals DO, but when in doubt, you can copy-paste the URL from the terminal into your web browser.
