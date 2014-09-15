@@ -7,11 +7,11 @@ Certain terminals can be configured for link clicking
 # URxvt
 
 Configure URxvt to match links and open in web browser on right-click by
-adding the following to $HOME/.Xresources
+adding the following to `$HOME/.Xresources`
 
     URxvt.perl-xt-common: default,matcher
     URxvt.urlLauncher: iceweasel
     URxvt.matcher.button: 3
     URxvt.matcher.pattern: \\bwww\\.[\\w-]\\.[\\w./?&@#-][\\w/-]
 
-where iceweasel is your browser command.
+where `iceweasel` is your browser command.
