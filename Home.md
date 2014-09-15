@@ -59,6 +59,7 @@ Note that installing sup via both your native package manager and using instruct
 * [[Notification Of New Messages]]
 * [[Composing Hooks]]
 * [[Viewing Attachments]]
+* [[Clicking On Links]]
 * [[Customizing Sup UI]]
 * [[Customizing Keys]]
 * [[Vim Integration]]
