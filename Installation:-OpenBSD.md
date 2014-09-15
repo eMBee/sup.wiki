@@ -4,7 +4,7 @@ Enough chit-chat, onto the good stuff:
 
 1. `$ sudo pkg_add xapian-core`
 1. `$ cd /tmp`
-1. `$ wget http://oligarchy.co.uk/xapian/1.2.15/xapian-bindings-1.2.15.tar.gz && tar xfz xapian-bindings-1.2.15.tar.gz && cd xapian-bindings-1.2.15 && ./configure && make
+1. `$ wget http://oligarchy.co.uk/xapian/1.2.15/xapian-bindings-1.2.15.tar.gz && tar xfz xapian-bindings-1.2.15.tar.gz && cd xapian-bindings-1.2.15 && ./configure && make`
 1. `$ sudo make install`
 1. `$ cd /tmp`
 1. `$ git clone https://github.com/sup-heliotrope/sup.git`
