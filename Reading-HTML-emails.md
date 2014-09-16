@@ -13,4 +13,4 @@ unless sibling_types.member? "text/plain"
 end
 ````
 
-Voila! Now, instead of seeing an HTML attachment when you an open an HTML email, you'll see the HTML converted to plain text. If you're curious, you can read more about [[Hooks]] (of which this an example).
+Voila! Now, instead of seeing an HTML attachment when you an open an HTML email, you'll see the HTML converted to plain text. If you're curious, you can read more about [[Hooks]] and [[Viewing Attachments]].
