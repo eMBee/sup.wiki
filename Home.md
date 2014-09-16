@@ -54,6 +54,7 @@ Note that installing sup via both your native package manager and using instruct
 * [[Adding Multiple Sources On The Same Server]]
 * [[Multiple Accounts And Reply]]
 * [[Hooks]]
+* [[Reading HTML emails]]
 * [[Triggering Mail Collection]]
 * [[Auto Add Labels To New Messages]]
 * [[Notification Of New Messages]]
