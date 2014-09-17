@@ -47,7 +47,7 @@ Here is the documentation for the hook:
       The decoded text of the attachment, or nil if not decoded.
 
 ## Viewing attachments
-By default Sup uses run-mailcap to open attachments on Linux and the ```open``` command on [[Mac OSX]]. Check this [thread](http://rubyforge.org/pipermail/sup-devel/2011-May/001113.html) on [sup-devel](http://rubyforge.org/pipermail/sup-devel/) for other solutions on how to view attachments and open HTML parts in a browser. Note that some of the solutions in the thread above uses quotes in an insecure way (see top of this page).
+By default Sup uses run-mailcap to open attachments on Linux and the ```open``` command on [[Mac OSX]]. Check this [thread](https://groups.google.com/d/msg/supmua/9wiVLKD9okY/vyk9iDVcX0oJ) on the [mailinglist](https://groups.google.com/forum/#!forum/supmua) for other solutions on how to view attachments and open HTML parts in a browser. Note that some of the solutions in the thread above uses quotes in an insecure way (see top of this page).
 
 The `mime-view.rb` hook can also be used to open attachments in an external viewer using [xdg-utils](http://cgit.freedesktop.org/xdg/xdg-utils/) in a way like [this (on linux)](https://github.com/gauteh/my-sup-hooks/blob/master/mime-view.rb):
 ```rb
