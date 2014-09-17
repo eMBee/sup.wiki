@@ -68,7 +68,6 @@ Note that installing sup via both your native package manager and using instruct
 * [[Customizing Colors]]
 * [[Lbdb Integration]]
 * [[Printing an email]]
-* [[Web Browser Integration]]
 * [[GPG]]
 * [[File Formats]]
 * [[Removing A Source]]
