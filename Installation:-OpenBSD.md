@@ -12,5 +12,6 @@ Enough chit-chat, onto the good stuff:
 1. comment out line in 'sup.gemspec': `s.add_runtime_dependency "xapian-ruby", "~> 1.2.15"`
 1. add a line in 'bin/sup' after `when /freebsd/; "libc.so.7"`: `when /openbsd/; "libc.so.73.1"`
 1. `$ bundle install`
+1. (optional) `sudo pkg_add gnupg-2.0.22p0 && gem install gpgme`
 1. `$ bin/sup-config`
 1. `$ bin/sup`
