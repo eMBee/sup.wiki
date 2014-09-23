@@ -1,1 +1,1 @@
-See [[https://github.com/sup-heliotrope/sup/wiki/Viewing-Attachments#decoding-attachments]].
+See [[Viewing-Attachments#decoding-attachments]].
