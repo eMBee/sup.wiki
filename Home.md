@@ -55,6 +55,7 @@ Note that installing sup via both your native package manager and using instruct
 * [[Multiple Accounts And Reply]]
 * [[Hooks]]
 * [[Reading HTML emails]]
+* [[Indexing HTML emails]]
 * [[Triggering Mail Collection]]
 * [[Auto Add Labels To New Messages]]
 * [[Notification Of New Messages]]
