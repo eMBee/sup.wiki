@@ -211,7 +211,7 @@ that button, enter any text you need to explain what your pull request
 is about and click the Submit button.
 
 There are some good tips for how to submit beautiful patches on the
-[Git project's SubmittingPatches document](http://repo.or.cz/w/git.git?a=blob;f=Documentation/SubmittingPatches;hb=HEAD).
+[Git project's Contributing pages](http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project).
 In particular, if you want to add explanatory/"cover letter" text,
 you can place it after the --- but before the diffstat in the
 email.
