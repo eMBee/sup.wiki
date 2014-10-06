@@ -14,7 +14,7 @@ The full list of hooks (with links to relevant pages) is:
 * custom-search
 * detailed-headers
 * extra-contact-addresses
-* goto
+* goto - see[[Follow an url]]
 * gpg-expand-keys - see [[GPG]] for more info
 * gpg-options - see [[GPG]] for more info
 * index-mode-date-widget
