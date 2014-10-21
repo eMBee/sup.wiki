@@ -9,8 +9,8 @@ are sourced and executed by Sup's HookManager.
 ## Trouble shooting
 
 Check if a hook is enabled by bringing up the console (press `~`) and then
-type `HookManager.enabled? "<hook>"`, where \<hook\> is any of the names from
-the list of hooks.
+type `HookManager.enabled? "<hook>"`, where `\<hook\>` is any of the names
+from the list of hooks.
 
 ## List of hooks
 
