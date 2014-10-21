@@ -1,5 +1,19 @@
 # Hooks
 
+Hooks are enabled upon Sup start. This means that whenever new hooks are
+added, Sup needs to be restarted for them to be enabled.
+
+Hook files does not need to be able to run in stand alone operation since they
+are sourced and executed by Sup's HookManager.
+
+## Trouble shooting
+
+Check if a hook is enabled by bringing up the console (press `~`) and then
+type `HookManager.enabled? "<hook>"`, where <hook> is any of the names from
+the list of hooks.
+
+## List of hooks
+
 The full list of hooks (with links to relevant pages) is:
 
 * after-poll - see [[Notification Of New Messages]] for an example.
@@ -40,7 +54,7 @@ The full list of hooks (with links to relevant pages) is:
 * terminal-title-text
 * time-to-nice-string
 
-## help output
+## Help output
 
 Here is the full output of `sup --list-hooks`:
 
