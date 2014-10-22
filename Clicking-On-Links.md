@@ -1,8 +1,7 @@
-Sup does not have any special support for clicking on links within an email.
-Many terminals DO, but when in doubt, you can copy-paste the URL from the
-terminal into your web browser.
+Sup 0.20 introduces the possibility to open the uri that is under the cursor
+with the `g` key as described in [[Follow an uri]].
 
-Certain terminals can be configured for link clicking
+Being not very supportive for mice Sup does not implement *clicking* on links within an email, but many terminals can be configured for link clicking
 
 # URxvt native support
 
