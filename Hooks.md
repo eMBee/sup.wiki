@@ -1,7 +1,9 @@
 # Hooks
 
 Hooks are enabled upon Sup start. This means that whenever new hooks are
-added, Sup needs to be restarted for them to be enabled.
+added, the old hooks have to be cleared by pressing the `H` key.
+If the keybinding hook is altered, it has to be rerun with `Ok` to take effect.
+Alternatively sup can be restarted for all hooks to be enabled.
 
 Hook files does not need to be able to run in stand alone operation since they
 are sourced and executed by Sup's HookManager.
