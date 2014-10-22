@@ -45,7 +45,7 @@ The full list of hooks (with links to relevant pages) is:
 * reply-to
 * search-list-filter
 * search-list-format
-* sendmail
+* sendmail - see [[sendEmail]] for an example
 * shutdown
 * sig-output
 * signature see [[Interactive Hooks]] for an example
