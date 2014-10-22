@@ -7,14 +7,10 @@ The names of the functions are quite self-explanatory.
  
 Common arguments are:
 
-##### domain
-token for internal use of BufferManager
-##### question
-string used as prompt
-##### completions
-array of possible answers, that can be completed by using the tab key
-##### default
-default value, it is written after the prompt and has to be deleted in order to substitute it!
+**domain:** token for internal use of BufferManager  
+**question:** string used as prompt  
+**completions:** array of possible answers, that can be completed by using the tab key  
+**default:** default value, it is written after the prompt and has to be deleted in order to substitute it!  
 
 Of use for writing interacive hooks are namely:
 ```ruby
