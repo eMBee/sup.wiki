@@ -48,7 +48,7 @@ The full list of hooks (with links to relevant pages) is:
 * sendmail
 * shutdown
 * sig-output
-* signature
+* signature see [[Interactive Hooks]] for an example
 * startup
 * status-bar-text
 * terminal-title-text
