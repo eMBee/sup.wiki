@@ -14,6 +14,9 @@ Check if a hook is enabled by bringing up the console (press `~`) and then
 type `HookManager.enabled? "<hook>"`, where `<hook>` is any of the names
 from the list of hooks.
 
+## Interactive Hooks
+-> [[Interactive Hooks]]
+
 ## List of hooks
 
 The full list of hooks (with links to relevant pages) is:
@@ -50,7 +53,7 @@ The full list of hooks (with links to relevant pages) is:
 * sendmail - see [[sendEmail]] for an example
 * shutdown
 * sig-output
-* signature see [[Interactive Hooks]] for an example
+* signature see [[Select Signature]] for an example
 * startup
 * status-bar-text
 * terminal-title-text
