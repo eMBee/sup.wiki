@@ -27,7 +27,7 @@ The full list of hooks (with links to relevant pages) is:
 * before-add-message - see  [[Auto Add Labels To New Messages]]
 * before-edit
 * before-poll - see [[Triggering Mail Collection]] for an example.
-* bounce-command
+* bounce-command[
 * check-attachment
 * crypto-mode - see [[GPG]] for more info
 * custom-search
@@ -64,7 +64,7 @@ The full list of hooks (with links to relevant pages) is:
 Here is the full output of `sup --list-hooks`:
 
     Have 37 registered hooks:
-    <a name=aftter-poll></a>
+    <a name=after-poll></a>
     after-poll
     ----------
     File: ~/.sup/hooks/after-poll.rb
