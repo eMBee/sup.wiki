@@ -41,7 +41,7 @@ else
 end
 ```
 
-Using sup's dialog functions [[Interactive Hooks]], it's possible to choose signatures manually:
+Using sup's [dialog functions[Interactive Hooks]]), it's possible to choose signatures manually:
 
 This is an example of an interactive signature hook. It prompts the user for a keyword to choose the signature that should be used for this message
 ```ruby
