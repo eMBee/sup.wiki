@@ -21,7 +21,7 @@ from the list of hooks.
 
 The full list of hooks (with links to relevant pages) is:
 
-* [after-poll](#after-poll) - see [[Notification Of New Messages]] for an example.
+* after-poll - see [[Notification Of New Messages]] for an example.
 * async-edit
 * attribution
 * before-add-message - see  [[Auto Add Labels To New Messages]]
@@ -64,8 +64,6 @@ The full list of hooks (with links to relevant pages) is:
 Here is the full output of `sup --list-hooks`:
 
     Have 37 registered hooks:
-
-<a name="after-poll"></a>
 
     after-poll
     ----------
