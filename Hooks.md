@@ -64,7 +64,9 @@ The full list of hooks (with links to relevant pages) is:
 Here is the full output of `sup --list-hooks`:
 
     Have 37 registered hooks:
-    <a name=after-poll></a>
+
+<a name="after-poll"></a>
+
     after-poll
     ----------
     File: ~/.sup/hooks/after-poll.rb
