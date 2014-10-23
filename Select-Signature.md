@@ -9,7 +9,7 @@ The default signature is specified on a per account base in sup's configuration.
 The `:signature:` configuration option expects a path to a text file containing the signature  
 [[Configuration Options]].
 
-The :edit_signature: configuration option enables or disables manual editing of the signature while a message is composed.
+The `:edit_signature:` configuration option enables or disables manual editing of the signature while a message is composed.
 
 A more flexible approach to generate signatures is the signature hook:
 
