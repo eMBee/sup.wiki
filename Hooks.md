@@ -42,7 +42,7 @@ The full list of hooks (with links to relevant pages) is:
 * label-list-filter
 * label-list-format
 * mark-as-spam
-* mentions-attachments
+* mentions-attachments - see [[Mentions Attachments]] for an example
 * mime-decode - see [[Viewing Attachments]] for an example
 * mime-view - see [[Viewing Attachments]] or [[Mac OSX]] for an example
 * publish
