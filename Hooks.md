@@ -53,7 +53,7 @@ The full list of hooks (with links to relevant pages) is:
 * sendmail - see [[sendEmail]] for an example
 * shutdown
 * sig-output
-* signature see [[Select Signature]] for an example
+* signature - see [[Select Signature]] for an example
 * startup
 * status-bar-text
 * terminal-title-text
