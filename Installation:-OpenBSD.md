@@ -6,7 +6,6 @@ Enough chit-chat, onto the good stuff:
 1. `$ cd /tmp`
 1. `$ wget http://oligarchy.co.uk/xapian/1.2.15/xapian-bindings-1.2.15.tar.gz && tar xfz xapian-bindings-1.2.15.tar.gz && cd xapian-bindings-1.2.15 && ./configure && make`
 1. `$ sudo make install`
-1. `$ cd /tmp`
 1. `$ gem install sup`
 1. (optional) `$ sudo pkg_add gnupg-2.0.22p0 && gem install gpgme`
 1. `$ sup-config`
