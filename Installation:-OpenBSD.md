@@ -7,11 +7,7 @@ Enough chit-chat, onto the good stuff:
 1. `$ wget http://oligarchy.co.uk/xapian/1.2.15/xapian-bindings-1.2.15.tar.gz && tar xfz xapian-bindings-1.2.15.tar.gz && cd xapian-bindings-1.2.15 && ./configure && make`
 1. `$ sudo make install`
 1. `$ cd /tmp`
-1. `$ git clone https://github.com/sup-heliotrope/sup.git`
-1. `$ cd sup`
-1. comment out line in 'sup.gemspec': `s.add_runtime_dependency "xapian-ruby", "~> 1.2.15"`
-1. add a line in 'bin/sup' after `when /freebsd/; "libc.so.7"`: `when /openbsd/; "libc.so.73.1"`
-1. `$ bundle install`
-1. (optional) `sudo pkg_add gnupg-2.0.22p0 && gem install gpgme`
-1. `$ bin/sup-config`
-1. `$ bin/sup`
+1. `$ gem install sup`
+1. (optional) `$ sudo pkg_add gnupg-2.0.22p0 && gem install gpgme`
+1. `$ sup-config`
+1. `$ sup`
