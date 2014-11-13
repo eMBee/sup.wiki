@@ -85,6 +85,20 @@ Easy, isn't it?
 introducing how to do that here. It's not as portable as python-keyring.
 And it'd be a little more tedious to retrieve password from offlineimap.
 
+## Using the excellent `pass` program
+
+If you use the password manager [pass](http://www.passwordstore.org/), you can also use it to retrieve the password for your accounts. As an example for offlineimap you make the following changes:
+
+```ini
+remotepasseval = subprocess.check_output(["pass", "show", "work/email"]).strip()
+```
+
+and create `~/.offlineimap.py` by running:
+
+```sh
+$ echo import subprocess >> ~/.offlineimap.py
+```
+
 ## See also
 
 * Archlinux Wiki: [Offlineimap#python-keyring](https://wiki.archlinux.org/index.php/Offlineimap#python-keyring)
