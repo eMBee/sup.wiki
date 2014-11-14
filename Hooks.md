@@ -23,7 +23,7 @@ The full list of hooks (with links to relevant pages) is:
 
 * after-poll - see [[Notification Of New Messages]] for an example.
 * async-edit
-* attribution - see [[Customize Attributions]]
+* attribution - see [[Customizing Attributions]]
 * before-add-message - see  [[Auto Add Labels To New Messages]]
 * before-edit
 * before-poll - see [[Triggering Mail Collection]] for an example.
@@ -33,7 +33,7 @@ The full list of hooks (with links to relevant pages) is:
 * custom-search
 * detailed-headers
 * extra-contact-addresses
-* forward-attribution - see [[Customize Attributions]]
+* forward-attribution - see [[Customizing Attributions]]
 * goto - see [[Follow an uri]]
 * gpg-expand-keys - see [[GPG]] for more info
 * gpg-options - see [[GPG]] for more info
