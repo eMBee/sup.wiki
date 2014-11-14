@@ -15,7 +15,7 @@ type `HookManager.enabled? "<hook>"`, where `<hook>` is any of the names
 from the list of hooks.
 
 ## Interactive Hooks
--> [[Interactive Hooks]]
+&rarr; [[Interactive Hooks]]
 
 ## List of hooks
 
@@ -23,7 +23,7 @@ The full list of hooks (with links to relevant pages) is:
 
 * after-poll - see [[Notification Of New Messages]] for an example.
 * async-edit
-* attribution
+* attribution - see [[Customize Attributions]]
 * before-add-message - see  [[Auto Add Labels To New Messages]]
 * before-edit
 * before-poll - see [[Triggering Mail Collection]] for an example.
@@ -33,6 +33,7 @@ The full list of hooks (with links to relevant pages) is:
 * custom-search
 * detailed-headers
 * extra-contact-addresses
+* forward-attribution - see [[Customize Attributions]]
 * goto - see [[Follow an uri]]
 * gpg-expand-keys - see [[GPG]] for more info
 * gpg-options - see [[GPG]] for more info
@@ -63,7 +64,7 @@ The full list of hooks (with links to relevant pages) is:
 
 Here is the full output of `sup --list-hooks`:
 
-    Have 37 registered hooks:
+    Have 38 registered hooks:
 
     after-poll
     ----------
@@ -199,6 +200,18 @@ Here is the full output of `sup --list-hooks`:
     Variables: none
     Return value: an array of email address strings.
     
+    forward-attribution
+    -------------------
+    File: ~/.sup/hooks/forward-attribution.rb
+    Generates the attribution for the forwarded message
+    (["--- Begin forwarded message from John Doe ---",
+    "--- End forwarded message ---"])
+    Variables:
+      message: a message object representing the message being replied to
+        (useful values include message.from.mediumname and message.date)
+    Return value:
+      A list containing two strings: the text of the begin line and the text of the end line
+
     goto
     ----
     File: ~/.sup/hooks/goto.rb
