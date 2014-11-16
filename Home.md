@@ -43,11 +43,13 @@ Note that installing sup via both your native package manager and using instruct
 
 * [[msmtp]]
 * [[putmail]]
+* [[sendEmail]]
 
 ## Configuring the way email is retrieved
 
 * [[OfflineIMAP]]
 * [[mbsync/isync]]
+* [[Fetchmail]]
 
 ## Advanced Usage
 
