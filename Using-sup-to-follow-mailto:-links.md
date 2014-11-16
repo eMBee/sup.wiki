@@ -29,3 +29,7 @@ Configuring the browser:
 
 * [firefox](https://mozilla.org): https://support.mozilla.org/en-US/kb/change-program-used-open-email-links
 * [uzbl](http://uzbl.org): customize your scheme handler (default is `$UZBL_DATA_DIR/scripts/scheme.py`)
+* [elinks](http://elinks.or.cz): add the following line to your elinks.conf:  
+ `set protocol.user.mailto.unix-xwin = "/home/ruthard/bin/sup-wrapper %u"`  
+
+
