@@ -52,7 +52,11 @@ end.join " "
 
 # call sendEmail -- eval is evil, and system is it's sister, but as all
 # evaled data originates from me, I consider it's use as save enough.
-system "/usr/bin/sendEmail #{verbose} #{addresses} -u \"#{message.header['Subject']}\"  #{smtp_login_data[account.email]} -o message-format=raw -o message-file=\"#{tmp.path}\""
+system "/usr/bin/sendEmail #{verbose} #{addresses} \
+                          -u \"#{message.header['Subject']}\" \
+                          #{smtp_login_data[account.email]} \
+                          -o message-format=raw \
+                          -o message-file=\"#{tmp.path}\""
 
 # save exitstate
 err = $?.exitstatus
