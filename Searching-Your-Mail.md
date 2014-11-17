@@ -1,6 +1,6 @@
 # Searching your mail
 
-**TODO: Starting with Sup 0.10, Sup uses Xapian as indexing backend. The following documentation on searching with Xapian was copied from the [NewUserGuide](New-User-Guide). It should be enhanced and completed by somebody who knows.**
+**TODO: The following documentation on searching with Xapian was copied from the [NewUserGuide](New-User-Guide). It should be enhanced and completed by somebody who knows.**
 
 Press 'L' to do a quick label search. You'll be prompted for a
 label; hit enter to bring up scrollable list of all the labels
