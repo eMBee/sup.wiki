@@ -14,8 +14,7 @@ search, following console conventions). Now type in your query
 (again, Ctrl-G to cancel at any point.) You can just type in
 arbitrary text, which will be matched on a per-word basis against
 the bodies of all email in the index, or you can make use of the
-full Xapian query syntax
-([http://xapian.org/docs/queryparser.html](http://xapian.org/docs/queryparser.html)):
+full Xapian query syntax (http://xapian.org/docs/queryparser.html):
 
 
 
@@ -66,7 +65,7 @@ oranges, it is equivalent to **subject:apples OR subject:oranges**
 
 You can make this explicit by using conjunctions like "AND", "OR",
 "NOT". Have a look at the
-[[Xapian QueryParser documentation]](HTTP://xapian.org/docs/) for
+[Xapian QueryParser documentation](http://xapian.org/docs/) for
 more information.
 
 
@@ -82,7 +81,7 @@ identifier for an email.
 
 
 Play around with the search, and see the
-[[Xapian documentation]](HTTP://xapian.org/docs/) for details on
+[Xapian documentation](http://xapian.org/docs/) for details on
 more sophisticated queries (date ranges, "within n words", etc.).
 
 For a complete description of all search keywords, check
