@@ -24,7 +24,7 @@ BufferManager::ask_for_account domain, question
 BufferManager::ask_yes_or_no question
 ```
 
-For outout to the user the HookManager provides `say`, so just use
+For output to the user the HookManager provides `say`, so just use
 
 ```Ruby
 say "message to the user"
