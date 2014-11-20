@@ -87,7 +87,7 @@ And it'd be a little more tedious to retrieve password from offlineimap.
 
 ## Using the excellent `pass` program
 
-If you use the password manager [pass](http://www.passwordstore.org/), you can also use it to retrieve the password for your accounts. As an example for offlineimap you make the following changes:
+If you use the password manager [pass](http://www.passwordstore.org/), you can also use it to retrieve the password for your accounts. As an example for offlineimap you make the following changes (given that you have stored your work email password in work/email):
 
 ```ini
 remotepasseval = subprocess.check_output(["pass", "show", "work/email"]).strip()
