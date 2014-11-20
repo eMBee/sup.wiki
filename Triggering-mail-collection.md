@@ -38,3 +38,18 @@ A similar example for offlineimap:
     end
     @last_fetch = Time.now
 
+A suggestion for `before-poll.rb` on a laptop
+---------------------------------------------
+
+If your internet connection comes and goes like when you are using a laptop, you may want to check for internet connectivity before running offlineimap. A simple (but probably not foolproof) way of doing this is as follows
+
+```ruby
+#~/.sup/hooks/before-poll.rb
+
+system "ping -c2 www.yahoo.com &> /dev/null"
+
+if $? == 0
+  say "Running offlineimap..."
+  system "offlineimap", "-o", "-u", "quiet"
+end
+```
