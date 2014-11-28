@@ -7,4 +7,10 @@
 1. `$ sup-config`
 1. `$ sup`
 
-This is only tested on OpenBSD 5.5...other versions will likely need different versions of the xapian-ruby bindings.
+This is only tested on OpenBSD 5.5 and 5.6. Other versions will likely
+need different versions of the xapian-ruby bindings.
+
+Note that as OpenBSD's console defaults to exporting `TERM=vt220` (and
+sup will crash if it thinks the terminal it's running in doesn't have
+color support), you should set this variable to something else if you're
+not running sup in X (`rxvt` should work).
