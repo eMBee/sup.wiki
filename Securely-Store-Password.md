@@ -99,7 +99,7 @@ remotepasseval = subprocess.check_output(["pass", "show", "work/email"]).strip()
 and create `~/.offlineimap.py`:
 
 ```sh
-$ echo import subprocess > ~/.offlineimap.py
+$ echo import subprocess >> ~/.offlineimap.py
 ```
 
 ## See also
