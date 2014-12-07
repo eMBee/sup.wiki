@@ -85,18 +85,21 @@ Easy, isn't it?
 introducing how to do that here. It's not as portable as python-keyring.
 And it'd be a little more tedious to retrieve password from offlineimap.
 
-## Using the excellent `pass` program
+## Using the `pass` program
 
-If you use the password manager [pass](http://www.passwordstore.org/), you can also use it to retrieve the password for your accounts. As an example for offlineimap you make the following changes (given that you have stored your work email password in work/email):
+The [pass](http://www.passwordstore.org/) password manager can be used to retrieve the password for your accounts. As an example for OfflineIMAP, you make the following changes (given that you have stored your work email password in work/email):
 
 ```ini
+[general]
+pythonfile = ~/.offlineimap.py
+
+[Repository ...]
 remotepasseval = subprocess.check_output(["pass", "show", "work/email"]).strip()
 ```
-
-and create `~/.offlineimap.py` by running:
+and create `~/.offlineimap.py`:
 
 ```sh
-$ echo import subprocess >> ~/.offlineimap.py
+$ echo import subprocess > ~/.offlineimap.py
 ```
 
 ## See also
