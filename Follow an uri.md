@@ -6,7 +6,7 @@ A good, generic hook is the following script:
 system("xdg-open #{uri} > /dev/null")
 ```
 
-**Warning: Any special shell characters are already escaped in `uri`, so don't attempt to wrap it in double quotes. This won't work: `system("xdg-open \"#{uri}\" > /dev/null")`
+**Warning:** Any special shell characters are already escaped in `uri`, so don't attempt to wrap it in double quotes. This won't work: `system("xdg-open \"#{uri}\" > /dev/null")`
 
 This requires installation of [xdg-utils](https://launchpad.net/xdg-utils). On archlinux, there is a packet for this, called `xdg-utils`
 
